@@ -1,0 +1,72 @@
+.package-purchase {
+  padding: 2rem 0;
+  min-height: 60vh;
+}
+
+.package-purchase .container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.package-purchase h2 {
+  margin-bottom: 2rem;
+  color: #019036;
+}
+
+.package-details {
+  background: #fff;
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  padding: 2rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.package-details h3 {
+  color: #212529;
+  margin-bottom: 1rem;
+}
+
+.package-price {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #019036;
+  margin-bottom: 2rem;
+}
+
+.package-features {
+  margin-bottom: 2rem;
+}
+
+.package-features h4 {
+  margin-bottom: 1rem;
+  color: #212529;
+}
+
+.package-features ul {
+  list-style: none;
+  padding: 0;
+}
+
+.package-features li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.package-features li:last-child {
+  border-bottom: none;
+}
+
+.purchase-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.package-purchase-error {
+  text-align: center;
+  padding: 2rem;
+  color: #dc3545;
+}
+

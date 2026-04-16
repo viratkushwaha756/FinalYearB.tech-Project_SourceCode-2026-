@@ -1,0 +1,161 @@
+{
+  "propertyId": "PROP000001",
+  "title": "Luxury PG for Girls in South Delhi",
+  "propertyType": "pg",
+  "description": "Beautiful PG with AC, WiFi, and food services. Located near metro station. Safe and secure accommodation for working professionals and students.",
+  "price": 12000,
+  "location": {
+    "address": "123, Safdarjung Enclave, South Delhi",
+    "area": "Safdarjung Enclave",
+    "city": "Delhi",
+    "state": "Delhi",
+    "pincode": "110029",
+    "coordinates": {
+      "latitude": 28.5355,
+      "longitude": 77.2120
+    }
+  },
+  "owner": "507f191e810c19729de860ea",
+  "images": [
+    {
+      "url": "/uploads/property1-main.jpg",
+      "thumbnail": "/uploads/property1-main-thumb.jpg",
+      "alt": "Property main image"
+    },
+    {
+      "url": "/uploads/property1-bedroom.jpg",
+      "thumbnail": "/uploads/property1-bedroom-thumb.jpg",
+      "alt": "Bedroom image"
+    },
+    {
+      "url": "/uploads/property1-kitchen.jpg",
+      "thumbnail": "/uploads/property1-kitchen-thumb.jpg",
+      "alt": "Kitchen image"
+    },
+    {
+      "url": "/uploads/property1-bathroom.jpg",
+      "thumbnail": "/uploads/property1-bathroom-thumb.jpg",
+      "alt": "Bathroom image"
+    }
+  ],
+  "accommodationFor": "female",
+  "rooms": [
+    {
+      "roomType": "Single Room",
+      "price": 12000,
+      "available": true,
+      "capacity": 1,
+      "amenities": ["WiFi", "AC", "Attached Bathroom", "Study Table"],
+      "images": ["/uploads/room1-single.jpg"],
+      "description": "Spacious single room with attached bathroom and study table"
+    },
+    {
+      "roomType": "Double Room",
+      "price": 20000,
+      "available": true,
+      "capacity": 2,
+      "amenities": ["WiFi", "AC", "Attached Bathroom"],
+      "images": ["/uploads/room2-double.jpg"],
+      "description": "Comfortable double sharing room with attached bathroom"
+    },
+    {
+      "roomType": "Triple Room",
+      "price": 27000,
+      "available": true,
+      "capacity": 3,
+      "amenities": ["WiFi", "AC", "Common Bathroom"],
+      "images": ["/uploads/room3-triple.jpg"],
+      "description": "Triple sharing room with common bathroom"
+    }
+  ],
+  "amenities": [
+    {
+      "name": "WiFi",
+      "available": true,
+      "icon": "fa-wifi"
+    },
+    {
+      "name": "AC",
+      "available": true,
+      "icon": "fa-snowflake"
+    },
+    {
+      "name": "Food",
+      "available": true,
+      "icon": "fa-utensils"
+    },
+    {
+      "name": "Laundry",
+      "available": true,
+      "icon": "fa-tshirt"
+    },
+    {
+      "name": "Security",
+      "available": true,
+      "icon": "fa-shield-alt"
+    },
+    {
+      "name": "Parking",
+      "available": true,
+      "icon": "fa-parking"
+    },
+    {
+      "name": "Housekeeping",
+      "available": true,
+      "icon": "fa-broom"
+    },
+    {
+      "name": "Power Backup",
+      "available": true,
+      "icon": "fa-bolt"
+    }
+  ],
+  "policies": [
+    {
+      "policy": "No smoking in rooms",
+      "available": true
+    },
+    {
+      "policy": "No pets allowed",
+      "available": true
+    },
+    {
+      "policy": "Visitors allowed till 10 PM",
+      "available": true
+    },
+    {
+      "policy": "Maintain cleanliness and hygiene",
+      "available": true
+    },
+    {
+      "policy": "No loud music after 10 PM",
+      "available": true
+    }
+  ],
+  "reviews": [],
+  "priceRange": {
+    "min": 12000,
+    "max": 27000
+  },
+  "breakfast": {
+    "included": false,
+    "price": 50
+  },
+  "rating": {
+    "average": 4.5,
+    "count": 12
+  },
+  "isVerified": true,
+  "isActive": true,
+  "isPremium": false,
+  "views": 150,
+  "featured": true,
+  "shortStayEnabled": false,
+  "shortStayConfig": {
+    "minHours": 1,
+    "maxHours": 24,
+    "slotSizeMinutes": 60,
+    "hourlyRate": 50,
+    "oneDayRate": 600
+  }
+}

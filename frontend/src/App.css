@@ -1,0 +1,14 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main content: prevent overlap when switching pages; isolate stacking */
+main {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+  overflow-x: hidden;
+}
+

@@ -1,0 +1,33 @@
+{
+  "propertyId": "PROP000002",
+  "title": "Affordable Boys Hostel in Jaipur",
+  "propertyType": "hostel",
+  "description": "Safe and affordable hostel accommodation for boys. Located near city center with easy access to public transport.",
+  "price": 7000,
+  "location": {
+    "address": "Malviya Nagar, Near Metro Station",
+    "area": "Malviya Nagar",
+    "city": "Jaipur",
+    "state": "Rajasthan"
+  },
+  "accommodationFor": "male",
+  "owner": "507f191e810c19729de860ea",
+  "images": [
+    {
+      "url": "/uploads/hostel-image-1.jpg",
+      "thumbnail": "/uploads/hostel-image-1.jpg",
+      "alt": "Hostel main image"
+    },
+    {
+      "url": "/uploads/hostel-bedroom.jpg",
+      "thumbnail": "/uploads/hostel-bedroom.jpg",
+      "alt": "Bedroom image"
+    }
+  ],
+  "priceRange": {
+    "min": 7000,
+    "max": 8500
+  },
+  "isActive": true,
+  "featured": false
+}

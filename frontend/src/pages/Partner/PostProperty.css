@@ -1,0 +1,649 @@
+/* PostProperty.css – brand-aligned */
+
+.post-property-page {
+  line-height: 1.5;
+  padding-bottom: 60px;
+}
+
+.post-property-page .container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* Hero gradient from brand.css */
+.post-property-page .post-property-hero {
+  padding: 48px 0 40px;
+  margin-bottom: var(--section-spacing);
+  text-align: center;               /* Center all hero content */
+}
+
+.post-property-page .hero-content h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  line-height: 1.1;
+  color: #ffffff;                   /* White for main heading */
+}
+
+.post-property-page .hero-subtitle {
+  font-size: 1rem;
+  max-width: 700px;
+  margin: 0 auto 24px;               /* Center the block */
+  color: #ffffff;                    /* White for subtitle */
+}
+
+.post-property-page .hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 600px;
+  margin: 0 auto;                    /* Center the stats container */
+}
+
+.post-property-page .hero-stats .stat-number {
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 6px;
+  color: #ffffff;                    /* White for stat numbers */
+}
+
+.post-property-page .hero-stats .stat-label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+  color: #ffffff;                    /* White for stat labels */
+}
+
+/* Optional subtle text shadow for better contrast against gradient */
+.post-property-page .hero-content h1,
+.post-property-page .hero-subtitle,
+.post-property-page .hero-stats .stat-number,
+.post-property-page .hero-stats .stat-label {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Main form layout */
+.post-property-page .post-property-container {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 48px;
+  align-items: start;
+  margin-bottom: 80px;
+}
+
+.post-property-page .progress-steps {
+  grid-column: 1 / -1;
+  margin-bottom: var(--section-spacing);
+}
+
+.post-property-page .progress-bar {
+  height: 2px;
+  background: var(--brand-border);
+  border-radius: 0;
+  margin-bottom: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.post-property-page .progress-fill {
+  height: 2px;
+  background: var(--brand-secondary);
+  transition: width 0.3s ease;
+  border-radius: 0;
+}
+
+.post-property-page .steps-container {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.post-property-page .step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+  flex: 1;
+}
+
+.post-property-page .step-number {
+  width: 40px;
+  height: 40px;
+  background: var(--brand-bg);
+  border: 1px solid var(--brand-border);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 550;
+  color: var(--brand-muted);
+  margin-bottom: 10px;
+  transition: 0.2s;
+}
+
+.post-property-page .step-item.active .step-number {
+  background: var(--brand-secondary);
+  border-color: var(--brand-secondary);
+  color: white;
+}
+
+.post-property-page .step-item.completed .step-number {
+  background: var(--brand-bg);
+  border-color: var(--brand-secondary);
+  color: var(--brand-secondary);
+}
+
+.post-property-page .step-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--brand-muted);
+  text-align: center;
+}
+
+.post-property-page .step-item.active .step-label {
+  color: var(--brand-text);
+  font-weight: 600;
+}
+
+.post-property-page .form-container {
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: var(--card-radius);
+  padding: 40px;
+  box-shadow: var(--card-shadow);
+}
+
+.post-property-page .step-header {
+  margin-bottom: 32px;
+}
+
+.post-property-page .step-header h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--brand-text);
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+}
+
+.post-property-page .step-header p {
+  font-size: 1rem;
+  color: var(--brand-muted);
+}
+
+.post-property-page .form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.post-property-page .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.post-property-page .form-group label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--brand-text);
+  letter-spacing: 0.01em;
+}
+
+.post-property-page .form-control {
+  padding: 12px 16px;
+  border: 1px solid var(--brand-border);
+  border-radius: 12px;
+  font-size: 0.98rem;
+  color: var(--brand-text);
+  background: var(--brand-surface);
+  transition: 0.15s;
+}
+
+.post-property-page .form-control:focus {
+  outline: none;
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 3px rgba(2, 144, 54, 0.1);
+}
+
+.post-property-page .form-hint {
+  font-size: 0.85rem;
+  color: #607a8a;
+  margin-top: 4px;
+}
+
+.post-property-page .char-count {
+  font-size: 0.85rem;
+  color: #607a8a;
+  text-align: right;
+}
+
+/* ----- Property Type Cards ----- */
+.post-property-page .property-type-grid,
+.post-property-page .accommodation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  margin-top: 6px;
+}
+
+.post-property-page .property-type-card,
+.post-property-page .accommodation-card {
+  border: 1px solid #e3ecf2;
+  border-radius: 16px;
+  padding: 16px 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: white;
+}
+
+.post-property-page .property-type-card:hover,
+.post-property-page .accommodation-card:hover {
+  border-color: #a3becb;
+  background: #fafdff;
+}
+
+.post-property-page .property-type-card.selected,
+.post-property-page .accommodation-card.selected {
+  border: 2px solid #1c4c5e;
+  background: #f2f8fc;
+}
+
+.post-property-page .type-label,
+.post-property-page .accommodation-label {
+  font-weight: 550;
+  color: #1a3a4a;
+  font-size: 1rem;
+}
+
+/* ----- Amenities (clean, no emoji) ----- */
+.post-property-page .amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.post-property-page .amenity-card {
+  border: 1px solid #e3ecf2;
+  border-radius: 14px;
+  padding: 16px 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.15s;
+  position: relative;
+  background: white;
+}
+
+.post-property-page .amenity-card:hover {
+  border-color: #a3becb;
+  background: #fafdff;
+}
+
+.post-property-page .amenity-card.selected {
+  border: 2px solid #1c4c5e;
+  background: #f2f8fc;
+}
+
+.post-property-page .amenity-label {
+  font-weight: 550;
+  color: #1a3a4a;
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+
+.post-property-page .amenity-check {
+  font-size: 1rem;
+  color: #1c4c5e;
+  font-weight: 600;
+  opacity: 0;
+}
+
+.post-property-page .amenity-card.selected .amenity-check {
+  opacity: 1;
+}
+
+.post-property-page .amenities-summary {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #e3ecf2;
+}
+
+.post-property-page .amenities-summary h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e3b4b;
+  margin-bottom: 16px;
+}
+
+.post-property-page .selected-amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.post-property-page .selected-amenity-tag {
+  background: #edf5f9;
+  padding: 8px 16px;
+  border-radius: 40px;
+  font-size: 0.9rem;
+  color: #1a3a4a;
+  font-weight: 450;
+}
+
+/* ----- Pricing, contact ----- */
+.post-property-page .input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.post-property-page .input-icon {
+  position: absolute;
+  left: 16px;
+  color: #5d7e8e;
+  font-weight: 450;
+}
+
+.post-property-page .input-with-icon .form-control {
+  padding-left: 36px;
+}
+
+.post-property-page .checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.post-property-page .checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  color: #2a4758;
+}
+
+.post-property-page .checkbox-custom {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #c2d3dd;
+  border-radius: 6px;
+  display: inline-block;
+  position: relative;
+}
+
+.post-property-page input[type="checkbox"]:checked + .checkbox-custom {
+  background-color: #1c4c5e;
+  border-color: #1c4c5e;
+}
+
+.post-property-page input[type="checkbox"]:checked + .checkbox-custom::after {
+  content: "✓";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 12px;
+}
+
+/* ----- Contact tips ----- */
+.post-property-page .contact-tips {
+  background: #f2f8fc;
+  border-radius: 20px;
+  padding: 24px;
+  display: flex;
+  gap: 18px;
+  margin-top: 16px;
+}
+
+.post-property-page .tip-icon {
+  font-size: 1.8rem;
+  color: #1c4c5e;
+}
+
+.post-property-page .tip-content h5 {
+  font-size: 1rem;
+  font-weight: 650;
+  color: #0a2838;
+  margin-bottom: 12px;
+}
+
+.post-property-page .tip-content ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.post-property-page .tip-content li {
+  font-size: 0.9rem;
+  color: #2c4a5b;
+  margin-bottom: 6px;
+}
+
+/* ----- Review cards ----- */
+.post-property-page .review-section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.post-property-page .review-card {
+  border: 1px solid #ecf2f7;
+  border-radius: 20px;
+  padding: 24px;
+}
+
+.post-property-page .review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.post-property-page .review-header h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #0e2a39;
+  margin: 0;
+}
+
+.post-property-page .edit-btn {
+  background: transparent;
+  border: 1px solid #c7d8e2;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  color: #1c4c5e;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.1s;
+}
+
+.post-property-page .edit-btn:hover {
+  background: #f2f8fc;
+  border-color: #1c4c5e;
+}
+
+.post-property-page .review-item {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f6fa;
+}
+
+.post-property-page .review-label {
+  font-weight: 600;
+  color: #3a5a6a;
+}
+
+.post-property-page .review-value {
+  color: #1e3b4b;
+}
+
+.post-property-page .amenities-review {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.post-property-page .amenity-review-tag {
+  background: #edf5f9;
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  color: #1a3a4a;
+}
+
+.post-property-page .final-check {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #e3ecf2;
+}
+
+/* ----- Form Actions ----- */
+.post-property-page .form-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 40px;
+  justify-content: flex-end;
+}
+
+.post-property-page .btn {
+  padding: 12px 28px;
+  border-radius: 40px;
+  font-weight: 550;
+  font-size: 0.98rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: 0.15s;
+  background: white;
+}
+
+.post-property-page .btn-primary {
+  background: #1c4c5e;
+  color: white;
+}
+
+.post-property-page .btn-primary:hover:not(:disabled) {
+  background: #0e3442;
+}
+
+.post-property-page .btn-secondary {
+  background: transparent;
+  border: 1px solid #9eb1bc;
+  color: #1c4c5e;
+}
+
+.post-property-page .btn-secondary:hover {
+  background: #f2f8fc;
+  border-color: #1c4c5e;
+}
+
+.post-property-page .btn-success {
+  background: #1c4c5e;
+  color: white;
+}
+
+.post-property-page .btn-outline {
+  border: 1px solid #cbd8e0;
+  color: #3f5e6e;
+}
+
+.post-property-page .btn-outline:hover {
+  background: #f8fbfd;
+}
+
+.post-property-page .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ----- Tips Sidebar (professional) ----- */
+.post-property-page .tips-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.post-property-page .tip-card,
+.post-property-page .support-card {
+  background: white;
+  border: 1px solid #ecf2f7;
+  border-radius: 24px;
+  padding: 32px 24px;
+}
+
+.post-property-page .tip-card h4,
+.post-property-page .support-card h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0e2a39;
+  margin-bottom: 20px;
+}
+
+.post-property-page .tip-card ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.post-property-page .tip-card li {
+  color: #2c4a5b;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+}
+
+.post-property-page .support-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.post-property-page .support-btn {
+  background: transparent;
+  border: 1px solid #c2d3dd;
+  padding: 12px;
+  border-radius: 40px;
+  font-weight: 500;
+  color: #1c4c5e;
+  cursor: pointer;
+  transition: 0.1s;
+}
+
+.post-property-page .support-btn:hover {
+  background: #f2f8fc;
+  border-color: #1c4c5e;
+}
+
+/* ----- Responsive ----- */
+@media (max-width: 1100px) {
+  .post-property-page .post-property-container {
+    grid-template-columns: 1fr;
+  }
+  .post-property-page .amenities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .post-property-page .container {
+    padding: 0 20px;
+  }
+  .post-property-page .hero-content h1 {
+    font-size: 2rem;
+  }
+  .post-property-page .steps-container {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .post-property-page .form-container {
+    padding: 24px;
+  }
+  .post-property-page .amenities-grid {
+    grid-template-columns: 1fr;
+  }
+}

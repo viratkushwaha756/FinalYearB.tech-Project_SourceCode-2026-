@@ -1,0 +1,16 @@
+﻿// MINIMAL App.jsx - No API calls
+import React from "react";
+
+function App() {
+  console.log("Minimal App loaded - NO API CALLS");
+  
+  return (
+    <div style={{ padding: "20px" }}>
+      <h1>Minimal React App</h1>
+      <p>This app makes NO API calls.</p>
+      <p>Check backend terminal for messages.</p>
+    </div>
+  );
+}
+
+export default App;

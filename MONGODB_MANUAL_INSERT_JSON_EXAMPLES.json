@@ -1,0 +1,212 @@
+[
+  {
+    "propertyId": "PROP000001",
+    "title": "Luxury PG for Girls in South Delhi",
+    "propertyType": "pg",
+    "description": "Beautiful PG with AC, WiFi, and food services. Located near metro station. Safe and secure accommodation for working professionals and students.",
+    "price": 12000,
+    "location": {
+      "address": "123, Safdarjung Enclave, South Delhi",
+      "area": "Safdarjung Enclave",
+      "city": "Delhi",
+      "state": "Delhi",
+      "pincode": "110029"
+    },
+    "accommodationFor": "female",
+    "owner": "507f191e810c19729de860ea",
+    "images": [
+      {
+        "url": "/uploads/property1-main.jpg",
+        "thumbnail": "/uploads/property1-main.jpg",
+        "alt": "Property main image"
+      },
+      {
+        "url": "/uploads/property1-bedroom.jpg",
+        "thumbnail": "/uploads/property1-bedroom.jpg",
+        "alt": "Bedroom image"
+      }
+    ],
+    "rooms": [
+      {
+        "roomType": "Single Room",
+        "price": 12000,
+        "available": true,
+        "capacity": 1,
+        "amenities": ["WiFi", "AC", "Attached Bathroom"],
+        "images": ["/uploads/room1-single.jpg"],
+        "description": "Spacious single room"
+      }
+    ],
+    "amenities": [
+      {
+        "name": "WiFi",
+        "available": true,
+        "icon": "fa-wifi"
+      },
+      {
+        "name": "AC",
+        "available": true,
+        "icon": "fa-snowflake"
+      },
+      {
+        "name": "Food",
+        "available": true,
+        "icon": "fa-utensils"
+      }
+    ],
+    "priceRange": {
+      "min": 12000,
+      "max": 20000
+    },
+    "isActive": true,
+    "featured": true
+  },
+  {
+    "propertyId": "PROP000002",
+    "title": "Affordable Boys Hostel in Jaipur",
+    "propertyType": "hostel",
+    "description": "Safe and affordable hostel accommodation for boys. Located near city center with easy access to public transport.",
+    "price": 7000,
+    "location": {
+      "address": "Malviya Nagar, Near Metro Station",
+      "area": "Malviya Nagar",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": "302017"
+    },
+    "accommodationFor": "male",
+    "owner": "507f191e810c19729de860ea",
+    "images": [
+      {
+        "url": "/uploads/hostel-image-1.jpg",
+        "thumbnail": "/uploads/hostel-image-1.jpg",
+        "alt": "Hostel main image"
+      },
+      {
+        "url": "/uploads/hostel-bedroom.jpg",
+        "thumbnail": "/uploads/hostel-bedroom.jpg",
+        "alt": "Bedroom image"
+      }
+    ],
+    "rooms": [
+      {
+        "roomType": "Double Room",
+        "price": 7000,
+        "available": true,
+        "capacity": 2,
+        "amenities": ["WiFi", "Common Bathroom"],
+        "images": ["/uploads/room-double.jpg"],
+        "description": "Double sharing room"
+      }
+    ],
+    "amenities": [
+      {
+        "name": "WiFi",
+        "available": true,
+        "icon": "fa-wifi"
+      },
+      {
+        "name": "Food",
+        "available": true,
+        "icon": "fa-utensils"
+      },
+      {
+        "name": "Security",
+        "available": true,
+        "icon": "fa-shield-alt"
+      }
+    ],
+    "priceRange": {
+      "min": 7000,
+      "max": 8500
+    },
+    "isActive": true,
+    "featured": false
+  },
+  {
+    "propertyId": "PROP000003",
+    "title": "Corporate PG for Professionals in Noida",
+    "propertyType": "corporate_pg",
+    "description": "Premium corporate PG with modern amenities including high-speed WiFi, AC rooms, daily housekeeping, and 24/7 security. Perfect for working professionals.",
+    "price": 15000,
+    "location": {
+      "address": "Sector 62, Noida",
+      "area": "Sector 62",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "pincode": "201309"
+    },
+    "accommodationFor": "both",
+    "owner": "507f191e810c19729de860ea",
+    "images": [
+      {
+        "url": "/uploads/corporate-pg-main.jpg",
+        "thumbnail": "/uploads/corporate-pg-main.jpg",
+        "alt": "Corporate PG main image"
+      },
+      {
+        "url": "/uploads/corporate-pg-bedroom.jpg",
+        "thumbnail": "/uploads/corporate-pg-bedroom.jpg",
+        "alt": "Bedroom image"
+      }
+    ],
+    "rooms": [
+      {
+        "roomType": "Single Occupancy",
+        "price": 15000,
+        "available": true,
+        "capacity": 1,
+        "amenities": ["WiFi", "AC", "Attached Bathroom", "Work Desk"],
+        "images": ["/uploads/room-single.jpg"],
+        "description": "Single occupancy room with work desk"
+      },
+      {
+        "roomType": "Double Occupancy",
+        "price": 25000,
+        "available": true,
+        "capacity": 2,
+        "amenities": ["WiFi", "AC", "Attached Bathroom"],
+        "images": ["/uploads/room-double.jpg"],
+        "description": "Double sharing room"
+      }
+    ],
+    "amenities": [
+      {
+        "name": "WiFi",
+        "available": true,
+        "icon": "fa-wifi"
+      },
+      {
+        "name": "AC",
+        "available": true,
+        "icon": "fa-snowflake"
+      },
+      {
+        "name": "Food",
+        "available": true,
+        "icon": "fa-utensils"
+      },
+      {
+        "name": "Housekeeping",
+        "available": true,
+        "icon": "fa-broom"
+      },
+      {
+        "name": "Security",
+        "available": true,
+        "icon": "fa-shield-alt"
+      },
+      {
+        "name": "Parking",
+        "available": true,
+        "icon": "fa-parking"
+      }
+    ],
+    "priceRange": {
+      "min": 15000,
+      "max": 25000
+    },
+    "isActive": true,
+    "featured": true
+  }
+]

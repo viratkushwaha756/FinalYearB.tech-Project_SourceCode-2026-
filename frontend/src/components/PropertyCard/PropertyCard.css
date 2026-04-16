@@ -1,0 +1,263 @@
+/* PropertyCard.css - UPDATED for new design */
+.property-card-new {
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  height: 100%;
+  position: relative;
+}
+
+.property-card-new:hover {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+  transform: translateY(-5px);
+}
+
+/* IMAGE SECTION */
+.property-image-wrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.property-main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.property-card-new:hover .property-main-image {
+  transform: scale(1.05);
+}
+
+/* NEW ARRIVAL BADGE */
+.new-arrival-badge {
+  position: absolute;
+  top: 15px;
+  right: 0;
+  background: #ff8400;
+  color: #ffffff;
+  padding: 3px 15px 3px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 3px 0 0 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* FAVORITE BUTTON */
+.favorite-button-new {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 2;
+}
+
+.favorite-button-new:hover {
+  background: #ffffff;
+  transform: scale(1.1);
+}
+
+.favorite-button-new i {
+  color: #ff4757;
+  font-size: 16px;
+}
+
+.favorite-button-new .favorite-active {
+  color: #ff0000;
+}
+
+/* CONTENT SECTION */
+.property-card-content {
+  padding: 20px;
+}
+
+/* PROPERTY TYPE BADGE */
+.property-type-badge-new {
+  display: inline-block;
+  background: #029036;
+  color: #ffffff;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+/* TITLE */
+.property-title-new {
+  font-size: 20px;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+/* PROPERTY ID */
+.property-id-new {
+  font-size: 14px;
+  color: #666666;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+/* LOCATION */
+.property-location-new {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  min-height: 42px;
+}
+
+.location-icon {
+  color: #029036;
+  font-size: 16px;
+  margin-right: 8px;
+  line-height: 1.5;
+  margin-top: 2px;
+}
+
+.location-text {
+  font-size: 14px;
+  color: #666666;
+  line-height: 1.5;
+  flex: 1;
+}
+
+/* DETAILS GRID */
+.property-details-grid-new {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #eeeeee;
+  padding-top: 15px;
+  margin-top: auto;
+}
+
+.detail-item {
+  flex: 1;
+}
+
+.detail-label {
+  font-size: 12px;
+  color: #666666;
+  margin-bottom: 5px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.detail-value {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.accommodation-type {
+  color: #007bff;
+}
+
+.price-amount {
+  font-size: 18px;
+  font-weight: 700;
+  color: #029036;
+}
+
+/* ACTION BUTTONS */
+.property-actions-new {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn-view-details {
+  flex: 1;
+  background: #029036;
+  color: #ffffff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+.btn-view-details:hover {
+  background: #027a2f;
+  transform: translateY(-1px);
+}
+
+.btn-view-details:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-enquiry-now {
+  flex: 1;
+  background: #ffffff;
+  color: #029036;
+  border: 2px solid #029036;
+  padding: 10px 15px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+.btn-enquiry-now:hover {
+  background: #029036;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.btn-enquiry-now:disabled {
+  background: #f5f5f5;
+  border-color: #cccccc;
+  color: #cccccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .property-image-wrapper {
+    height: 180px;
+  }
+  
+  .property-card-content {
+    padding: 15px;
+  }
+  
+  .property-title-new {
+    font-size: 18px;
+  }
+  
+  .property-details-grid-new {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .property-actions-new {
+    flex-direction: column;
+  }
+}

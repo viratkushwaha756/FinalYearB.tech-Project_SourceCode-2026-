@@ -1,0 +1,512 @@
+/* PostRequirement.css – brand-aligned, no duplication */
+
+.requirements-page {
+  line-height: 1.5;
+  padding-bottom: 60px;
+}
+
+.requirements-page .container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* Hero uses gradient from brand.css – now centered with white text */
+.requirements-page .requirements-hero {
+  padding: 48px 0 40px;
+  margin-bottom: var(--section-spacing);
+  text-align: center;               /* Center all hero content */
+}
+
+.requirements-page .requirements-hero h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #ffffff;                   /* White for main heading */
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Better contrast on gradient */
+}
+
+.requirements-page .hero-subtitle {
+  font-size: 1rem;
+  max-width: 600px;
+  margin: 0 auto;                    /* Center the block */
+  color: #ffffff;                    /* White for subtitle */
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* ----- Toggle Controls ----- */
+.requirements-page .toggle-section {
+  margin-bottom: var(--section-spacing);
+}
+
+.requirements-page .toggle-group {
+  display: flex;
+  gap: 2px;
+  background: var(--brand-bg);
+  padding: 4px;
+  border-radius: 60px;
+  width: fit-content;
+  border: 1px solid var(--brand-border);
+}
+
+.requirements-page .toggle-btn {
+  padding: 12px 28px;
+  border: none;
+  background: transparent;
+  border-radius: 60px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--brand-muted);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.requirements-page .toggle-btn.active {
+  background: var(--brand-surface);
+  color: var(--brand-secondary);
+  box-shadow: var(--card-shadow);
+}
+
+/* ----- Layout: Form + Sidebar ----- */
+.requirements-layout {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 40px;
+  align-items: start;
+  margin-bottom: 80px;
+}
+
+/* ----- Form Card ----- */
+.requirements-page .form-card {
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+}
+
+.requirements-page .form-card-header {
+  padding: 24px 28px;
+  border-bottom: 1px solid var(--brand-border);
+  background: var(--brand-bg);
+}
+
+.requirements-page .form-card-header h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--brand-secondary);
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.requirements-page .form-card-body {
+  padding: 32px;
+}
+
+/* ----- Form Elements ----- */
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1 1 calc(50% - 12px);
+}
+
+.form-group.col-6 {
+  flex: 1 1 calc(50% - 12px);
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1e3b4b;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.form-control {
+  padding: 12px 16px;
+  border: 1px solid #dbe4ea;
+  border-radius: 12px;
+  font-size: 0.98rem;
+  color: #1e3b4b;
+  background: white;
+  transition: 0.15s;
+  width: 100%;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #6f98a8;
+  box-shadow: 0 0 0 3px rgba(28,76,94,0.06);
+}
+
+select.form-control {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%233f5e6e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 44px;
+}
+
+textarea.form-control {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.field-hint {
+  font-size: 0.85rem;
+  color: #607a8a;
+  margin-top: 6px;
+}
+
+/* ----- Section Cards (Location, Budget, Preferences) ----- */
+.section-card {
+  border: 1px solid #ecf2f7;
+  border-radius: 20px;
+  margin-bottom: 28px;
+  background: white;
+}
+
+.section-card-header {
+  padding: 20px 24px;
+  border-bottom: 1px solid #ecf2f7;
+  background: #fafcfd;
+}
+
+.section-card-header h3 {
+  font-size: 1.2rem;
+  font-weight: 550;
+  color: #0e2a39;
+  margin: 0;
+}
+
+.section-card-body {
+  padding: 24px;
+}
+
+/* ----- Amenities Checkbox Grid ----- */
+.amenities-check-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.amenity-check-item {
+  display: flex;
+  align-items: center;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  color: #2a4758;
+}
+
+.checkbox-label input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.checkbox-custom {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #c2d3dd;
+  border-radius: 6px;
+  display: inline-block;
+  position: relative;
+  transition: 0.1s;
+}
+
+.checkbox-label input[type="checkbox"]:checked + .checkbox-custom {
+  background-color: #1c4c5e;
+  border-color: #1c4c5e;
+}
+
+.checkbox-label input[type="checkbox"]:checked + .checkbox-custom::after {
+  content: "✓";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.amenity-text {
+  color: #1e3b4b;
+  font-weight: 400;
+}
+
+/* ----- Form Actions ----- */
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #ecf2f7;
+}
+
+.requirements-page .btn {
+  padding: 12px 32px;
+  border-radius: 40px;
+  font-weight: 550;
+  font-size: 0.98rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: 0.15s;
+  background: var(--brand-surface);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.requirements-page .btn-primary {
+  background: var(--brand-secondary);
+  color: white;
+}
+
+.requirements-page .btn-primary:hover:not(:disabled) {
+  filter: brightness(0.9);
+}
+
+.requirements-page .btn-secondary {
+  background: transparent;
+  border: 1px solid var(--brand-border);
+  color: var(--brand-secondary);
+}
+
+.requirements-page .btn-secondary:hover {
+  background: var(--brand-bg);
+  border-color: var(--brand-secondary);
+}
+
+.requirements-page .btn-outline {
+  border: 1px solid var(--brand-border);
+  color: var(--brand-muted);
+  background: var(--brand-surface);
+}
+
+.requirements-page .btn-outline:hover {
+  background: var(--brand-bg);
+  border-color: var(--brand-secondary);
+}
+
+.requirements-page .btn-block {
+  width: 100%;
+}
+
+.requirements-page .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Sidebar Cards – scoped to avoid overlap */
+.requirements-page .sidebar-column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.requirements-page .info-card {
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+}
+
+.requirements-page .info-card-header {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--brand-border);
+  background: var(--brand-bg);
+}
+
+.requirements-page .info-card-header h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--brand-text);
+  margin: 0;
+}
+
+.requirements-page .info-card-body {
+  padding: 24px;
+}
+
+.requirements-page .benefits-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.requirements-page .benefits-list li {
+  padding: 10px 0;
+  padding-left: 28px;
+  position: relative;
+  color: var(--brand-text);
+  border-bottom: 1px solid var(--brand-border);
+}
+
+.requirements-page .benefits-list li:last-child {
+  border-bottom: none;
+}
+
+.requirements-page .benefits-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  color: var(--brand-secondary);
+  font-weight: 600;
+}
+
+.requirements-page .help-card p {
+  margin-bottom: 24px;
+  color: var(--brand-text);
+}
+
+.requirements-page .help-card strong {
+  color: var(--brand-text);
+}
+
+/* Active Requirements – scoped */
+.requirements-page .active-requirements-card {
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  margin-bottom: 60px;
+  box-shadow: var(--card-shadow);
+}
+
+.requirements-page .active-requirements-header {
+  padding: 28px 32px;
+  border-bottom: 1px solid var(--brand-border);
+  background: var(--brand-bg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.requirements-page .active-requirements-header h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--brand-text);
+  margin: 0;
+}
+
+.requirements-page .active-requirements-body {
+  padding: 32px;
+}
+
+.requirements-page .empty-state {
+  text-align: center;
+  padding: 48px 24px;
+}
+
+.requirements-page .empty-state p {
+  font-size: 1.1rem;
+  color: var(--brand-muted);
+  margin-bottom: 24px;
+}
+
+.requirements-page .table-wrapper {
+  overflow-x: auto;
+  border-radius: var(--card-radius);
+  border: 1px solid var(--brand-border);
+}
+
+.requirements-page .requirements-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.requirements-page .requirements-table th {
+  background: var(--brand-bg);
+  color: var(--brand-text);
+  font-weight: 600;
+  padding: 16px 20px;
+  text-align: left;
+  border-bottom: 1px solid var(--brand-border);
+  white-space: nowrap;
+}
+
+.requirements-page .requirements-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--brand-border);
+  color: var(--brand-text);
+}
+
+.requirements-page .requirements-table tr:last-child td {
+  border-bottom: none;
+}
+
+.requirements-page .requirements-table tr:hover td {
+  background: var(--brand-bg);
+}
+
+.requirements-page .badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 40px;
+  font-size: 0.8rem;
+  font-weight: 550;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.requirements-page .badge-info {
+  background: var(--brand-bg);
+  color: var(--brand-secondary);
+}
+
+.requirements-page .badge-success {
+  background: #e2f0e8;
+  color: #1d6b4e;
+}
+
+@media (max-width: 1100px) {
+  .requirements-page .requirements-layout {
+    grid-template-columns: 1fr;
+  }
+  .requirements-page .amenities-check-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .requirements-page .container { padding: 0 20px; }
+  .requirements-page .requirements-hero h1 { font-size: 2rem; }
+  .requirements-page .toggle-group { width: 100%; }
+  .requirements-page .toggle-btn {
+    flex: 1;
+    text-align: center;
+    padding: 12px 16px;
+  }
+  .requirements-page .form-row { flex-direction: column; gap: 16px; }
+  .requirements-page .form-group.col-6 { flex: 1 1 100%; }
+  .requirements-page .amenities-check-grid { grid-template-columns: 1fr; }
+  .requirements-page .active-requirements-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .requirements-page .requirements-table { font-size: 0.85rem; }
+  .requirements-page .requirements-table th,
+  .requirements-page .requirements-table td { padding: 12px; }
+}

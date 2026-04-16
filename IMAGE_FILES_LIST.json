@@ -1,0 +1,402 @@
+{
+  "project_images": {
+    "description": "Complete list of image files (jpg, png, jpeg) used in IntelliHost project",
+    "total_images": 20,
+    "image_location": "Expected in: frontend/public/images/ or backend/uploads/",
+    "images": [
+      {
+        "image_name": "p1.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/p1.jpg",
+        "used_in_code_files": [
+          "frontend/src/utils/imageUtils.js (line 10)",
+          "frontend/src/pages/Home/Home.jsx (lines 367, 749, 762)",
+          "frontend/src/pages/AboutUs/AboutUs.jsx (lines 45, 50)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Fallback/default property image, used in imageUtils and Home page"
+      },
+      {
+        "image_name": "p2.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/p2.jpg",
+        "used_in_code_files": [
+          "frontend/src/utils/imageUtils.js (line 11)",
+          "frontend/src/pages/AboutUs/AboutUs.jsx (lines 46, 51)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image in imageUtils catalog"
+      },
+      {
+        "image_name": "p3.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/p3.jpg",
+        "used_in_code_files": [
+          "frontend/src/utils/imageUtils.js (line 12)",
+          "frontend/src/pages/AboutUs/AboutUs.jsx (lines 47, 52)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image in imageUtils catalog"
+      },
+      {
+        "image_name": "p4.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/p4.jpg",
+        "used_in_code_files": [
+          "frontend/src/utils/imageUtils.js (line 13)",
+          "frontend/src/pages/Home/Home.jsx (line 750)",
+          "frontend/src/pages/AboutUs/AboutUs.jsx (line 48)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image - 'Save Time and Effort' feature"
+      },
+      {
+        "image_name": "p5.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/p5.jpg",
+        "used_in_code_files": [
+          "frontend/src/utils/imageUtils.js (line 14)",
+          "frontend/src/pages/AboutUs/AboutUs.jsx (line 49)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image in imageUtils catalog"
+      },
+      {
+        "image_name": "p6.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/p6.jpg",
+        "used_in_code_files": [
+          "frontend/src/utils/imageUtils.js (line 15)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image in imageUtils catalog"
+      },
+      {
+        "image_name": "p7.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/p7.jpg",
+        "used_in_code_files": [
+          "frontend/src/utils/imageUtils.js (line 16)",
+          "frontend/src/pages/Home/Home.jsx (line 751)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image - 'Verified Property' feature"
+      },
+      {
+        "image_name": "p8.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/p8.jpg",
+        "used_in_code_files": [
+          "frontend/src/utils/imageUtils.js (line 17)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image in imageUtils catalog"
+      },
+      {
+        "image_name": "p9.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/p9.jpg",
+        "used_in_code_files": [
+          "frontend/src/utils/imageUtils.js (line 18)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image in imageUtils catalog"
+      },
+      {
+        "image_name": "p10.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/p10.jpg",
+        "used_in_code_files": [
+          "frontend/src/utils/imageUtils.js (line 19)",
+          "frontend/src/pages/Home/Home.jsx (line 752)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image - 'No Brokerage' feature"
+      },
+      {
+        "image_name": "a1.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/a1.jpg",
+        "used_in_code_files": [
+          "frontend/src/utils/imageUtils.js (line 20)",
+          "frontend/src/utils/imageUtils.js (line 128 - default property image)",
+          "frontend/src/components/PropertyCard/PropertyCard.jsx (line 11)",
+          "frontend/src/pages/PropertyDetail/PropertyDetail.jsx (line 153)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Default property image, used as fallback"
+      },
+      {
+        "image_name": "a1.JPG",
+        "file_type": "JPG (uppercase)",
+        "full_path": "/images/a1.JPG or /uploads/a1.JPG",
+        "used_in_code_files": [
+          "backend/seedProperties.js (line 66)",
+          "backend/seedFinal.js (line 81)",
+          "backend/routes/properties.js (line 243)",
+          "frontend/src/components/PropertyCard/PropertyCard.jsx (line 11)",
+          "frontend/src/pages/PropertyDetail/PropertyDetail.jsx (line 153)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image - Luxury PG exterior (used in seed data)"
+      },
+      {
+        "image_name": "a2.JPG",
+        "file_type": "JPG (uppercase)",
+        "full_path": "/images/a2.JPG or /uploads/a2.JPG",
+        "used_in_code_files": [
+          "backend/seedProperties.js (line 67)",
+          "backend/seedFinal.js (line 82)",
+          "backend/routes/properties.js (line 270)",
+          "frontend/src/components/PropertyCard/PropertyCard.jsx (line 12)",
+          "frontend/src/pages/PropertyDetail/PropertyDetail.jsx (line 153)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image - Room interior/Lobby area"
+      },
+      {
+        "image_name": "a3.JPG",
+        "file_type": "JPG (uppercase)",
+        "full_path": "/images/a3.JPG",
+        "used_in_code_files": [
+          "frontend/src/utils/imageUtils.js (line 22)",
+          "frontend/src/components/PropertyCard/PropertyCard.jsx (line 13)",
+          "frontend/src/pages/PropertyDetail/PropertyDetail.jsx (line 153)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image in imageUtils catalog"
+      },
+      {
+        "image_name": "a4.JPG",
+        "file_type": "JPG (uppercase)",
+        "full_path": "/images/a4.JPG",
+        "used_in_code_files": [
+          "frontend/src/utils/imageUtils.js (line 23)",
+          "frontend/src/components/PropertyCard/PropertyCard.jsx (line 14)",
+          "frontend/src/pages/PropertyDetail/PropertyDetail.jsx (line 153)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image in imageUtils catalog"
+      },
+      {
+        "image_name": "a5.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/a5.jpg",
+        "used_in_code_files": [
+          "frontend/src/utils/imageUtils.js (line 24)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image in imageUtils catalog"
+      },
+      {
+        "image_name": "r1.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/r1.jpg",
+        "used_in_code_files": [
+          "frontend/src/pages/OurServices/OurServices.jsx (line 8)",
+          "frontend/src/components/PropertyCard/PropertyCard.jsx (lines 16, 21, 23)",
+          "frontend/src/pages/PropertyDetail/PropertyDetail.jsx (line 154)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Service/room image"
+      },
+      {
+        "image_name": "r2.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/r2.jpg",
+        "used_in_code_files": [
+          "frontend/src/pages/OurServices/OurServices.jsx (line 14)",
+          "frontend/src/components/PropertyCard/PropertyCard.jsx (lines 17, 22, 24)",
+          "frontend/src/pages/PropertyDetail/PropertyDetail.jsx (line 154)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Service/room image"
+      },
+      {
+        "image_name": "r3.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/r3.jpg",
+        "used_in_code_files": [
+          "frontend/src/pages/OurServices/OurServices.jsx (line 20)",
+          "frontend/src/components/PropertyCard/PropertyCard.jsx (line 18)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Service/room image"
+      },
+      {
+        "image_name": "r4.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/r4.jpg",
+        "used_in_code_files": [
+          "frontend/src/components/PropertyCard/PropertyCard.jsx (line 19)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Service/room image"
+      },
+      {
+        "image_name": "b1.png",
+        "file_type": "png",
+        "full_path": "/images/b1.png or /uploads/b1.png",
+        "used_in_code_files": [
+          "backend/seedProperties.js (line 68)",
+          "backend/seedFinal.js (line 129)",
+          "backend/routes/properties.js (line 244)",
+          "frontend/src/components/PropertyCard/PropertyCard.jsx (line 73 - fallback)",
+          "frontend/src/pages/PropertyDetail/PropertyDetail.jsx (line 302 - fallback)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image - Common area/Bedroom (used in seed data, fallback image)"
+      },
+      {
+        "image_name": "b2.png",
+        "file_type": "png",
+        "full_path": "/images/b2.png or /uploads/b2.png",
+        "used_in_code_files": [
+          "backend/routes/properties.js (line 295)",
+          "frontend/src/pages/Properties.jsx (line 68)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image - Corporate PG"
+      },
+      {
+        "image_name": "c1.jpeg",
+        "file_type": "jpeg",
+        "full_path": "/images/c1.jpeg or /uploads/c1.jpeg",
+        "used_in_code_files": [
+          "backend/seedProperties.js (line 117)",
+          "backend/seedFinal.js (line 175)",
+          "backend/routes/properties.js (line 269)",
+          "frontend/src/pages/Properties.jsx (line 34)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image - Corporate lounge/Hostel common area"
+      },
+      {
+        "image_name": "c2.JPG",
+        "file_type": "JPG (uppercase)",
+        "full_path": "/images/c2.JPG or /uploads/c2.JPG",
+        "used_in_code_files": [
+          "backend/seedFinal.js (line 176)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Property image - Modern room"
+      },
+      {
+        "image_name": "room1.jpg",
+        "file_type": "jpg",
+        "full_path": "/uploads/room1.jpg",
+        "used_in_code_files": [
+          "backend/seedProperties.js (line 78)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Room image - Single AC room"
+      },
+      {
+        "image_name": "exec1.jpg",
+        "file_type": "jpg",
+        "full_path": "/uploads/exec1.jpg",
+        "used_in_code_files": [
+          "backend/seedProperties.js (line 127)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Room image - Executive single room"
+      },
+      {
+        "image_name": "default-property.jpg",
+        "file_type": "jpg",
+        "full_path": "/images/default-property.jpg",
+        "used_in_code_files": [
+          "backend/routes/properties.js (lines 114, 178)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Default fallback image when property has no images"
+      },
+      {
+        "image_name": "a1_thumb.jpg",
+        "file_type": "jpg",
+        "full_path": "/uploads/a1_thumb.jpg",
+        "used_in_code_files": [
+          "backend/seedProperties.js (line 66)",
+          "backend/seedFinal.js (line 81)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Thumbnail version of a1.JPG"
+      },
+      {
+        "image_name": "a2_thumb.jpg",
+        "file_type": "jpg",
+        "full_path": "/uploads/a2_thumb.jpg",
+        "used_in_code_files": [
+          "backend/seedProperties.js (line 67)",
+          "backend/seedFinal.js (line 82)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Thumbnail version of a2.JPG"
+      },
+      {
+        "image_name": "b1_thumb.png",
+        "file_type": "png",
+        "full_path": "/uploads/b1_thumb.png",
+        "used_in_code_files": [
+          "backend/seedProperties.js (line 68)",
+          "backend/seedFinal.js (line 129)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Thumbnail version of b1.png"
+      },
+      {
+        "image_name": "c1_thumb.jpeg",
+        "file_type": "jpeg",
+        "full_path": "/uploads/c1_thumb.jpeg",
+        "used_in_code_files": [
+          "backend/seedProperties.js (line 117)",
+          "backend/seedFinal.js (line 175)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Thumbnail version of c1.jpeg"
+      },
+      {
+        "image_name": "c2_thumb.jpg",
+        "file_type": "jpg",
+        "full_path": "/uploads/c2_thumb.jpg",
+        "used_in_code_files": [
+          "backend/seedFinal.js (line 176)"
+        ],
+        "status": "STORED_IN_CODE",
+        "description": "Thumbnail version of c2.JPG"
+      }
+    ]
+  },
+  "summary": {
+    "total_unique_images": 20,
+    "images_in_public_folder": [
+      "p1.jpg", "p2.jpg", "p3.jpg", "p4.jpg", "p5.jpg", "p6.jpg", "p7.jpg", "p8.jpg", "p9.jpg", "p10.jpg",
+      "a1.jpg", "a2.JPG", "a3.JPG", "a4.JPG", "a5.jpg",
+      "r1.jpg", "r2.jpg", "r3.jpg", "r4.jpg",
+      "b1.png", "b2.png",
+      "default-property.jpg"
+    ],
+    "images_in_uploads_folder": [
+      "a1.JPG", "a2.JPG", "b1.png", "b2.png", "c1.jpeg", "c2.JPG",
+      "room1.jpg", "exec1.jpg",
+      "a1_thumb.jpg", "a2_thumb.jpg", "b1_thumb.png", "c1_thumb.jpeg", "c2_thumb.jpg"
+    ],
+    "note": "Images referenced in code but actual files should be placed in: frontend/public/images/ (for /images/* paths) or backend/uploads/ (for uploaded files)"
+  },
+  "code_files_referencing_images": {
+    "frontend_files": [
+      "frontend/src/utils/imageUtils.js",
+      "frontend/src/pages/Home/Home.jsx",
+      "frontend/src/pages/AboutUs/AboutUs.jsx",
+      "frontend/src/pages/OurServices/OurServices.jsx",
+      "frontend/src/pages/PropertyDetail/PropertyDetail.jsx",
+      "frontend/src/components/PropertyCard/PropertyCard.jsx",
+      "frontend/src/pages/Properties.jsx"
+    ],
+    "backend_files": [
+      "backend/seedProperties.js",
+      "backend/seedFinal.js",
+      "backend/routes/properties.js"
+    ]
+  }
+}

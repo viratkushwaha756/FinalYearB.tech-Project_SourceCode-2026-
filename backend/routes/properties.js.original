@@ -1,0 +1,287 @@
+const express = require('express');
+const router = express.Router();
+const Property = require('../models/Property');
+const mongoose = require('mongoose');
+
+// ==============================================
+// ✅ TEST ROUTE
+// ==============================================
+router.get('/test', (req, res) => {
+  res.json({
+    success: true,
+    message: 'Properties API is working!'
+  });
+});
+
+// ==============================================
+// ✅ LATEST PROPERTIES (for homepage)
+// ==============================================
+router.get('/latest', async (req, res) => {
+  try {
+    const limit = parseInt(req.query.limit) || 6;
+    
+    const properties = await Property.find({ isActive: true })
+      .select('title description price location propertyType accommodationFor amenities images rating featured createdAt')
+      .populate('owner', 'name email phone')
+      .sort({ createdAt: -1 })
+      .limit(limit);
+    
+    res.json({
+      success: true,
+      count: properties.length,
+      data: properties
+    });
+  } catch (error) {
+    res.status(500).json({
+      success: false,
+      message: 'Server error fetching latest properties'
+    });
+  }
+});
+
+// ==============================================
+// ✅ MAIN GET PROPERTIES ROUTE
+// ==============================================
+router.get('/', async (req, res) => {
+  try {
+    const {
+      limit = 12,
+      page = 1,
+      sort = 'createdAt',
+      order = 'desc',
+      city,
+      propertyType,
+      minPrice,
+      maxPrice,
+      accommodationFor
+    } = req.query;
+
+    // Build filter
+    const filter = { isActive: true };
+
+    if (city && city.trim() !== '') {
+      filter['location.city'] = new RegExp(city.trim(), 'i');
+    }
+    
+    if (propertyType && propertyType !== 'all' && propertyType.trim() !== '') {
+      filter.propertyType = propertyType.trim();
+    }
+    
+    if (accommodationFor && accommodationFor !== 'all' && accommodationFor.trim() !== '') {
+      filter.accommodationFor = accommodationFor.trim();
+    }
+
+    // Handle price filtering
+    if (minPrice || maxPrice) {
+      const priceFilter = {};
+      
+      if (minPrice && !isNaN(minPrice)) {
+        priceFilter.$gte = parseFloat(minPrice);
+      }
+      
+      if (maxPrice && !isNaN(maxPrice)) {
+        priceFilter.$lte = parseFloat(maxPrice);
+      }
+      
+      if (Object.keys(priceFilter).length > 0) {
+        filter.$or = [
+          { price: priceFilter },
+          { 'priceRange.min': priceFilter }
+        ];
+      }
+    }
+
+    // Convert to numbers
+    const pageNum = parseInt(page);
+    const limitNum = parseInt(limit);
+    const skip = (pageNum - 1) * limitNum;
+    
+    // Sort configuration
+    const sortConfig = {};
+    sortConfig[sort] = order === 'desc' ? -1 : 1;
+
+    // Execute query
+    const properties = await Property.find(filter)
+      .select('title description price location propertyType accommodationFor amenities images rating featured createdAt')
+      .populate('owner', 'name email phone')
+      .sort(sortConfig)
+      .skip(skip)
+      .limit(limitNum);
+
+    const total = await Property.countDocuments(filter);
+    
+    res.json({
+      success: true,
+      count: properties.length,
+      total,
+      page: pageNum,
+      pages: Math.ceil(total / limitNum),
+      data: properties
+    });
+  } catch (error) {
+    res.status(500).json({
+      success: false,
+      message: 'Server error fetching properties'
+    });
+  }
+});
+
+// ==============================================
+// ✅ GET SINGLE PROPERTY
+// ==============================================
+router.get('/:id', async (req, res) => {
+  try {
+    const { id } = req.params;
+    
+    // Check if valid ObjectId
+    if (!mongoose.Types.ObjectId.isValid(id)) {
+      return res.status(400).json({
+        success: false,
+        message: 'Invalid property ID format'
+      });
+    }
+
+    const property = await Property.findById(id)
+      .populate('owner', 'name email phone');
+
+    if (!property) {
+      return res.status(404).json({
+        success: false,
+        message: 'Property not found'
+      });
+    }
+
+    res.json({
+      success: true,
+      data: property
+    });
+  } catch (error) {
+    if (error.name === 'CastError') {
+      return res.status(400).json({
+        success: false,
+        message: 'Invalid property ID'
+      });
+    }
+    
+    res.status(500).json({
+      success: false,
+      message: 'Server error fetching property'
+    });
+  }
+});
+
+// ==============================================
+// ✅ CREATE TEST PROPERTIES (for development)
+// ==============================================
+router.post('/create-test', async (req, res) => {
+  try {
+    if (process.env.NODE_ENV !== 'development') {
+      return res.status(403).json({
+        success: false,
+        message: 'Only available in development mode'
+      });
+    }
+
+    const testProperties = [
+      {
+        title: 'Luxury PG for Girls in Delhi',
+        description: 'Beautiful PG with AC, WiFi, and food services. Located near metro station.',
+        price: 12000,
+        priceRange: { min: 12000, max: 15000 },
+        location: {
+          address: '123 Main Street, Safdarjung Enclave',
+          city: 'Delhi',
+          state: 'Delhi'
+        },
+        propertyType: 'pg',
+        accommodationFor: 'female',
+        amenities: ['WiFi', 'AC', 'Food', 'Laundry', 'Security', 'Parking'],
+        images: [
+          { url: '/images/a1.JPG', alt: 'Luxury PG exterior' },
+          { url: '/images/b1.png', alt: 'Bedroom' }
+        ],
+        rating: { average: 4.5, count: 24 },
+        isActive: true,
+        featured: true
+      },
+      {
+        title: 'Cozy Hostel for Students in Mumbai',
+        description: 'Affordable hostel near college campus with study room and common area.',
+        price: 8000,
+        priceRange: { min: 8000, max: 10000 },
+        location: {
+          address: '456 Marine Drive, Andheri West',
+          city: 'Mumbai',
+          state: 'Maharashtra'
+        },
+        propertyType: 'hostel',
+        accommodationFor: 'both',
+        amenities: ['WiFi', 'Common Room', 'Security', 'Study Area', 'Library'],
+        images: [
+          { url: '/images/c1.jpeg', alt: 'Hostel common area' },
+          { url: '/images/a2.JPG', alt: 'Hostel rooms' }
+        ],
+        rating: { average: 4.2, count: 18 },
+        isActive: true,
+        featured: true
+      },
+      {
+        title: 'Premium Corporate PG in Bangalore',
+        description: 'Corporate PG with all amenities for working professionals.',
+        price: 15000,
+        priceRange: { min: 15000, max: 20000 },
+        location: {
+          address: '789 Tech Park, Koramangala',
+          city: 'Bangalore',
+          state: 'Karnataka'
+        },
+        propertyType: 'corporate_pg',
+        accommodationFor: 'male',
+        amenities: ['WiFi', 'AC', 'Gym', 'Swimming Pool', 'Cafeteria'],
+        images: [
+          { url: '/images/b2.png', alt: 'Corporate PG' }
+        ],
+        rating: { average: 4.7, count: 32 },
+        isActive: true,
+        featured: true
+      }
+    ];
+
+    // Create owner reference
+    const User = require('../models/User');
+    let owner = await User.findOne({ email: 'test@example.com' });
+    
+    if (!owner) {
+      owner = new User({
+        name: 'Test Owner',
+        email: 'test@example.com',
+        phone: '9876543210',
+        password: 'password123',
+        role: 'host'
+      });
+      await owner.save();
+    }
+
+    // Add owner to properties
+    const propertiesWithOwner = testProperties.map(property => ({
+      ...property,
+      owner: owner._id
+    }));
+
+    const createdProperties = await Property.insertMany(propertiesWithOwner);
+
+    res.json({
+      success: true,
+      message: 'Test properties created successfully',
+      count: createdProperties.length,
+      data: createdProperties
+    });
+  } catch (error) {
+    res.status(500).json({
+      success: false,
+      message: 'Server error creating test properties'
+    });
+  }
+});
+
+module.exports = router;

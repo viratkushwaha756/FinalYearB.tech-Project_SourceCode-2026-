@@ -1,0 +1,248 @@
+/* Shared brand styling – professional palette across all pages */
+:root {
+  --brand-primary: #029036;
+  --brand-secondary: #1a237e;
+  --brand-accent: #ffb3d9;
+  --brand-surface: #ffffff;
+  --brand-muted: #4b5563;
+  --brand-text: #1f2937;
+  --brand-border: #e5e7eb;
+  --brand-bg: #f4f6f8;
+  /* Section/component consistency */
+  --section-spacing: 40px;
+  --card-radius: 14px;
+  --card-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+  --hero-padding: 32px 0 28px;
+}
+
+body {
+  background: var(--brand-bg);
+  color: var(--brand-text);
+}
+
+/* Page wrappers – background and typography */
+.about-us-page,
+.our-services-page,
+.services-page,
+.contact-us-page,
+.contact-page,
+.properties-page,
+.post-requirement-page,
+.requirements-page,
+.contact-requests-page,
+.favorite-properties-page,
+.favorites-page,
+.user-profile-page,
+.partner-page,
+.partner-properties-page,
+.post-property-page,
+.booking-page,
+.packages-page,
+.admin-bookings-page {
+  background: var(--brand-bg);
+  color: var(--brand-text);
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Hero/title bars – consistent gradient */
+.page-title,
+.hero-section,
+.about-us-page .hero-section,
+.services-hero,
+.services-page .services-hero,
+.contact-hero,
+.contact-page .contact-hero,
+.requests-hero,
+.favorites-hero,
+.profile-hero,
+.post-property-hero,
+.requirements-hero {
+  background: linear-gradient(120deg, var(--brand-secondary), var(--brand-primary));
+  color: #fff;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.08);
+}
+
+.page-title h1,
+.hero-section .hero-title,
+.about-us-page .hero-section .hero-title,
+.services-hero h1,
+.services-page .services-hero h1,
+.contact-hero h1,
+.contact-page .contact-hero h1,
+.requests-hero h1,
+.favorites-hero h1,
+.profile-hero h1,
+.post-property-hero h1,
+.requirements-hero h1 {
+  color: #fff;
+}
+
+.hero-section .hero-subtitle,
+.about-us-page .hero-section .hero-subtitle,
+.contact-hero .hero-subtitle,
+.requests-hero .hero-subtitle,
+.favorites-hero .hero-subtitle,
+.requirements-hero .hero-subtitle {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+/* Shared card styling */
+.about-content,
+.services-grid .service-card,
+.features-grid .feature-card,
+.features-grid .feature-item,
+.contact-form-section,
+.enquiry-tabs,
+.info-card,
+.filters-sidebar,
+.properties-grid,
+.requests-container,
+.profile-main,
+.profile-sidebar,
+.requirement-form,
+.properties-cards .property-card-wrapper {
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+  border-radius: 14px;
+}
+
+/* Buttons */
+.btn,
+.btn-primary,
+.btn-save,
+.btn-send,
+.search-btn,
+.apply-filters-btn,
+.partner-btn,
+.cta-btn.primary,
+.search-box .search-btn {
+  background: var(--brand-primary);
+  color: #fff;
+  border: 1px solid var(--brand-primary);
+}
+
+.btn:hover,
+.btn-primary:hover,
+.btn-save:hover,
+.btn-send:hover,
+.search-btn:hover,
+.apply-filters-btn:hover,
+.partner-btn:hover,
+.cta-btn.primary:hover {
+  background: var(--brand-secondary);
+  border-color: var(--brand-secondary);
+}
+
+.btn-outline,
+.partner-btn.outline,
+.cta-btn.outline,
+.cta-btn.secondary {
+  background: transparent;
+  color: var(--brand-primary);
+  border: 1px solid var(--brand-primary);
+}
+
+.btn-outline:hover,
+.partner-btn.outline:hover,
+.cta-btn.outline:hover,
+.cta-btn.secondary:hover {
+  background: rgba(10, 122, 60, 0.08);
+  color: var(--brand-secondary);
+}
+
+/* Text accents */
+.section-title-main,
+.services-intro h2,
+.process-section h2,
+.features-section h2,
+.about-content h2,
+.about-content h3,
+.contact-form-section h3,
+.info-header h3,
+.properties-main-header h2 {
+  color: var(--brand-secondary);
+}
+
+.hero-subtitle,
+.section-description,
+.about-content p,
+.contact-form-section p,
+.properties-header-info p {
+  color: var(--brand-muted);
+}
+
+/* Filter chips and badges */
+.filter-tag,
+.badge,
+.menu-badge {
+  background: rgba(2, 144, 54, 0.08);
+  color: var(--brand-primary);
+  border: 1px solid rgba(2, 144, 54, 0.25);
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+  border-color: var(--brand-border);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 2px rgba(10, 122, 60, 0.15);
+}
+
+/* Stat cards & highlights */
+.stat-card,
+.info-card,
+.feature-card,
+.service-card,
+.requests-stats .stat-card,
+.properties-grid,
+.filters-sidebar {
+  border: 1px solid var(--brand-border);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card .stat-number {
+  color: var(--brand-secondary);
+}
+
+/* Gradients that need toning down */
+.service-card::before,
+.info-card::before {
+  background: var(--brand-primary);
+}
+
+.tab-item.active,
+.menu-item.active {
+  background: linear-gradient(135deg, var(--brand-secondary), var(--brand-primary));
+  color: #fff;
+}
+
+.tab-item,
+.menu-item {
+  border-color: var(--brand-border);
+  background: #f8fafc;
+}
+
+/* Tables and lists */
+.list-group-item:hover,
+.table-hover tbody tr:hover {
+  background: rgba(10, 122, 60, 0.05);
+}
+
+/* Empty states */
+.empty-state,
+.no-properties {
+  color: var(--brand-muted);
+}
+
+/* Utility */
+.text-center {
+  color: var(--brand-text);
+}
+

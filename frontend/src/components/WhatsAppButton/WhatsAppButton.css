@@ -1,0 +1,22 @@
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  text-align: right;
+  font-size: 22px;
+  padding: 15px;
+  border-radius: 5px;
+  z-index: 999999;
+  color: #fff;
+}
+
+.whatsapp img {
+  width: 45px;
+  display: block;
+  margin: auto;
+}
+
+.whatsapp a {
+  display: block;
+}
+

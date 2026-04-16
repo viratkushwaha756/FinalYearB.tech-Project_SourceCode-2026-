@@ -1,0 +1,484 @@
+{
+  "mongodb_collections": {
+    "description": "Complete list of MongoDB collections used in IntelliHost project",
+    "total_collections": 13,
+    "collections": [
+      {
+        "collection_name": "users",
+        "model_file": "backend/models/User.js",
+        "status": "ACTIVE",
+        "description": "User accounts (customers, hosts, admins with role='user')",
+        "schema_example": {
+          "_id": "ObjectId",
+          "name": "String (required)",
+          "email": "String (required, unique, lowercase)",
+          "phone": "String (required)",
+          "password": "String (required, hashed, select: false)",
+          "gender": "String (enum: ['male', 'female', 'other'], default: 'other')",
+          "role": "String (enum: ['user', 'admin', 'host'], default: 'user')",
+          "isVerified": "Boolean (default: false)",
+          "profileImage": "String (default: '')",
+          "favoriteProperties": ["ObjectId (ref: 'Property')"],
+          "lastLogin": "Date",
+          "createdAt": "Date (auto)",
+          "updatedAt": "Date (auto)"
+        },
+        "routes_used": [
+          "POST /api/auth/register",
+          "POST /api/auth/login",
+          "GET /api/users/profile",
+          "PUT /api/users/profile",
+          "POST /api/users/favorite/:propertyId",
+          "GET /api/admin/users"
+        ]
+      },
+      {
+        "collection_name": "properties",
+        "model_file": "backend/models/Property.js",
+        "status": "ACTIVE",
+        "description": "Property listings (PG, Hostel, Corporate PG, Studio, etc.)",
+        "schema_example": {
+          "_id": "ObjectId",
+          "propertyId": "String (required, unique)",
+          "title": "String (required)",
+          "slug": "String (unique, lowercase)",
+          "propertyType": "String (required, lowercase, dynamic - no enum)",
+          "description": "String (required)",
+          "price": "Number (required, default: 0)",
+          "location": {
+            "address": "String (required)",
+            "area": "String (required)",
+            "city": "String (required)",
+            "state": "String (required)",
+            "pincode": "String",
+            "coordinates": {
+              "latitude": "Number",
+              "longitude": "Number"
+            }
+          },
+          "owner": "ObjectId (required, ref: 'User')",
+          "images": [
+            {
+              "url": "String",
+              "thumbnail": "String",
+              "alt": "String"
+            }
+          ],
+          "accommodationFor": "String (enum: ['male', 'female', 'both'], required)",
+          "rooms": [
+            {
+              "roomType": "String",
+              "price": "Number (required)",
+              "available": "Boolean (default: true)",
+              "capacity": "Number",
+              "amenities": ["String"],
+              "images": ["String"],
+              "description": "String"
+            }
+          ],
+          "amenities": [
+            {
+              "name": "String",
+              "available": "Boolean (default: true)",
+              "icon": "String"
+            }
+          ],
+          "shortStayEnabled": "Boolean (default: false)",
+          "shortStayConfig": {
+            "hourlyRate": "Number",
+            "oneDayRate": "Number"
+          },
+          "isActive": "Boolean (default: true)",
+          "featured": "Boolean (default: false)",
+          "rating": {
+            "average": "Number",
+            "count": "Number"
+          },
+          "views": "Number (default: 0)",
+          "createdAt": "Date (auto)",
+          "updatedAt": "Date (auto)"
+        },
+        "routes_used": [
+          "GET /api/properties",
+          "GET /api/properties/:id",
+          "POST /api/admin/properties",
+          "PUT /api/admin/properties/:id",
+          "DELETE /api/admin/properties/:id",
+          "GET /api/properties/latest",
+          "GET /api/properties/featured"
+        ]
+      },
+      {
+        "collection_name": "bookings",
+        "model_file": "backend/models/Booking.js",
+        "status": "ACTIVE",
+        "description": "Booking records (monthly and short-stay/hourly)",
+        "schema_example": {
+          "_id": "ObjectId",
+          "user": "ObjectId (required, ref: 'User')",
+          "property": "Mixed (required, ref: 'Property' - can be ObjectId or String)",
+          "room": {
+            "roomType": "String",
+            "roomId": "String"
+          },
+          "bookingType": "String (enum: ['monthly', 'short_stay'], default: 'monthly')",
+          "shortStay": {
+            "isShortStay": "Boolean (default: false)",
+            "from": "Date",
+            "to": "Date",
+            "durationHours": "Number",
+            "pricingMode": "String (enum: ['hourly', 'daily', 'custom'], default: 'hourly')"
+          },
+          "checkIn": "Date (required)",
+          "checkOut": "Date (required)",
+          "guests": "Number (default: 1)",
+          "totalAmount": "Number (required)",
+          "status": "String (enum: ['pending', 'confirmed', 'cancelled', 'completed'], default: 'pending')",
+          "payment": {
+            "status": "String (enum: ['pending', 'paid', 'failed', 'refunded'], default: 'pending')",
+            "method": "String",
+            "transactionId": "String",
+            "paidAt": "Date",
+            "paymentId": "String",
+            "paymentToken": "String",
+            "upiString": "String",
+            "qrCode": "String",
+            "amount": "Number",
+            "generatedAt": "Date"
+          },
+          "contactInfo": {
+            "name": "String",
+            "phone": "String",
+            "email": "String"
+          },
+          "remarks": "String",
+          "qrCode": {
+            "data": "String",
+            "token": "String",
+            "generatedAt": "Date"
+          },
+          "bookingReference": "String (unique, sparse)",
+          "isConfirmed": "Boolean (default: false)",
+          "confirmedAt": "Date",
+          "receiptGenerated": "Boolean (default: false)",
+          "createdAt": "Date (auto)",
+          "updatedAt": "Date (auto)"
+        },
+        "routes_used": [
+          "POST /api/bookings",
+          "POST /api/bookings/short-stay",
+          "GET /api/bookings",
+          "GET /api/admin/bookings",
+          "GET /api/admin/short-stay/bookings",
+          "PUT /api/admin/short-stay/bookings/:id/checkout",
+          "PUT /api/admin/short-stay/bookings/:id/cancel",
+          "GET /api/bookings/short-stay/availability-by-date",
+          "POST /api/bookings/short-stay/check-availability",
+          "POST /api/bookings/short-stay/price"
+        ]
+      },
+      {
+        "collection_name": "admin",
+        "model_file": "backend/models/Admin.js",
+        "status": "ACTIVE",
+        "description": "Admin accounts (explicit collection name: 'admin')",
+        "schema_example": {
+          "_id": "ObjectId",
+          "name": "String (required)",
+          "email": "String (required, lowercase)",
+          "phone": "String (default: '')",
+          "password": "String (required, select: false)",
+          "gender": "String (default: 'other')",
+          "role": "String (default: 'admin')",
+          "isVerified": "Boolean (default: true)",
+          "createdAt": "Date (auto)",
+          "updatedAt": "Date (auto)"
+        },
+        "routes_used": [
+          "POST /api/admin/register",
+          "POST /api/auth/admin/login"
+        ]
+      },
+      {
+        "collection_name": "locations",
+        "model_file": "backend/models/Location.js",
+        "status": "ACTIVE",
+        "description": "City and state locations for properties",
+        "schema_example": {
+          "_id": "ObjectId",
+          "city": "String (required, lowercase)",
+          "state": "String (required, lowercase)",
+          "stateCode": "String (uppercase)",
+          "isActive": "Boolean (default: true)",
+          "displayOrder": "Number (default: 0)",
+          "createdAt": "Date (auto)",
+          "updatedAt": "Date (auto)"
+        },
+        "indexes": [
+          "{ city: 1, state: 1 } (unique)"
+        ],
+        "routes_used": [
+          "GET /api/settings/locations",
+          "GET /api/settings/locations/all",
+          "POST /api/settings/locations",
+          "PUT /api/settings/locations/:id",
+          "DELETE /api/settings/locations/:id"
+        ]
+      },
+      {
+        "collection_name": "propertytypes",
+        "model_file": "backend/models/PropertyType.js",
+        "status": "ACTIVE",
+        "description": "Property type catalog (PG, Hostel, Corporate PG, etc.)",
+        "schema_example": {
+          "_id": "ObjectId",
+          "value": "String (required, unique, lowercase)",
+          "label": "String (required)",
+          "description": "String",
+          "icon": "String (default: 'fa-building')",
+          "image": "String (default: '')",
+          "isActive": "Boolean (default: true)",
+          "displayOrder": "Number (default: 0)",
+          "createdAt": "Date (auto)",
+          "updatedAt": "Date (auto)"
+        },
+        "routes_used": [
+          "GET /api/settings/property-types",
+          "GET /api/settings/property-types/all",
+          "POST /api/settings/property-types",
+          "PUT /api/settings/property-types/:id",
+          "DELETE /api/settings/property-types/:id"
+        ]
+      },
+      {
+        "collection_name": "site_settings",
+        "model_file": "backend/models/SiteSetting.js",
+        "status": "ACTIVE",
+        "description": "Site-wide settings (explicit collection name: 'site_settings')",
+        "schema_example": {
+          "_id": "ObjectId",
+          "defaultShortStayHourlyRate": "Number (default: 50)",
+          "defaultShortStayOneDayRate": "Number (default: 600)",
+          "updatedAt": "Date (auto)"
+        },
+        "routes_used": [
+          "GET /api/settings/site",
+          "PUT /api/settings/site"
+        ]
+      },
+      {
+        "collection_name": "contacts",
+        "model_file": "backend/models/Contact.js",
+        "status": "ACTIVE",
+        "description": "Contact form submissions",
+        "schema_example": {
+          "_id": "ObjectId",
+          "name": "String (required)",
+          "email": "String (required, lowercase)",
+          "phone": "String",
+          "subject": "String",
+          "message": "String (required)",
+          "status": "String (enum: ['new', 'read', 'replied', 'archived'], default: 'new')",
+          "source": "String (default: 'contact_page')",
+          "createdAt": "Date (auto)"
+        },
+        "routes_used": [
+          "POST /api/contact",
+          "GET /api/admin/contacts",
+          "PUT /api/admin/contacts/:id"
+        ]
+      },
+      {
+        "collection_name": "contactrequests",
+        "model_file": "backend/models/ContactRequest.js",
+        "status": "ACTIVE",
+        "description": "Contact requests from users to property owners/partners",
+        "schema_example": {
+          "_id": "ObjectId",
+          "user": "ObjectId (required, ref: 'User')",
+          "property": "ObjectId (required, ref: 'Property')",
+          "owner": "ObjectId (required, ref: 'Partner')",
+          "status": "String (enum: ['pending', 'viewed', 'contacted', 'responded', 'rejected', 'closed'], default: 'pending')",
+          "message": "String",
+          "viewedAt": "Date",
+          "contactedAt": "Date",
+          "createdAt": "Date (auto)"
+        },
+        "routes_used": [
+          "POST /api/users/contact-request/:propertyId",
+          "GET /api/partners/contact-requests",
+          "PUT /api/partners/contact-requests/:id/view",
+          "PUT /api/partners/contact-requests/:id/contact"
+        ]
+      },
+      {
+        "collection_name": "reviews",
+        "model_file": "backend/models/Review.js",
+        "status": "ACTIVE",
+        "description": "Property reviews and ratings",
+        "schema_example": {
+          "_id": "ObjectId",
+          "user": "ObjectId (required, ref: 'User')",
+          "property": "ObjectId (required, ref: 'Property')",
+          "booking": "ObjectId (ref: 'Booking')",
+          "rating": "Number (required, min: 1, max: 5, integer)",
+          "title": "String (maxlength: 100)",
+          "comment": "String (required, minlength: 10, maxlength: 1000)",
+          "isVerified": "Boolean (default: false)",
+          "helpful": {
+            "count": "Number (default: 0)",
+            "users": ["ObjectId (ref: 'User')"]
+          },
+          "reports": [
+            {
+              "user": "ObjectId (ref: 'User')",
+              "reason": "String",
+              "reportedAt": "Date"
+            }
+          ],
+          "replies": [
+            {
+              "user": "ObjectId (ref: 'User')",
+              "comment": "String",
+              "createdAt": "Date"
+            }
+          ],
+          "status": "String (enum: ['pending', 'approved', 'rejected', 'hidden'], default: 'pending')",
+          "createdAt": "Date (auto)",
+          "updatedAt": "Date (auto)"
+        },
+        "indexes": [
+          "{ user: 1, property: 1 } (unique)",
+          "{ property: 1, rating: 1 }",
+          "{ property: 1, createdAt: -1 }"
+        ],
+        "routes_used": [
+          "POST /api/reviews/property/:propertyId",
+          "GET /api/reviews/property/:propertyId",
+          "PUT /api/reviews/:id/helpful",
+          "POST /api/reviews/:id/report"
+        ]
+      },
+      {
+        "collection_name": "requirements",
+        "model_file": "backend/models/Requirement.js",
+        "status": "ACTIVE",
+        "description": "User requirements/submissions for property matching",
+        "schema_example": {
+          "_id": "ObjectId",
+          "user": "ObjectId (ref: 'User')",
+          "name": "String (required)",
+          "email": "String (required)",
+          "phone": "String (required)",
+          "propertyType": "String (enum: ['pg', 'hostel', 'corporate_pg', 'studio', 'all'], required)",
+          "location": {
+            "city": "String (required)",
+            "area": "String",
+            "state": "String"
+          },
+          "budget": {
+            "min": "Number",
+            "max": "Number"
+          },
+          "accommodationFor": "String (enum: ['male', 'female', 'both'])",
+          "requirements": "String",
+          "status": "String (enum: ['pending', 'matched', 'completed', 'cancelled'], default: 'pending')",
+          "matchedProperties": ["ObjectId (ref: 'Property')"],
+          "createdAt": "Date (auto)",
+          "updatedAt": "Date (auto)"
+        },
+        "routes_used": [
+          "POST /api/requirements",
+          "GET /api/admin/requirements",
+          "PUT /api/requirements/:id"
+        ]
+      },
+      {
+        "collection_name": "packages",
+        "model_file": "backend/models/Package.js",
+        "status": "ACTIVE",
+        "description": "Subscription packages (Free, Freemium, Premium)",
+        "schema_example": {
+          "_id": "ObjectId",
+          "name": "String (required, enum: ['Free', 'Freemium', 'Premium'])",
+          "price": "Number (required, default: 0)",
+          "features": {
+            "contactViews": "Number (required)",
+            "prioritySupport": "Boolean (default: false)",
+            "dedicatedManager": "Boolean (default: false)",
+            "agreementSupport": "Boolean (default: false)",
+            "complementaryStay": "Boolean (default: false)",
+            "refundGuarantee": "Boolean (default: false)"
+          },
+          "isActive": "Boolean (default: true)",
+          "createdAt": "Date (auto)"
+        },
+        "routes_used": [
+          "GET /api/packages",
+          "POST /api/packages/purchase",
+          "GET /api/users/packages"
+        ]
+      },
+      {
+        "collection_name": "partners",
+        "model_file": "backend/models/Partner.js",
+        "status": "ACTIVE",
+        "description": "Partner/owner accounts (property owners)",
+        "schema_example": {
+          "_id": "ObjectId",
+          "name": "String (required)",
+          "email": "String (required, unique, lowercase)",
+          "phone": "String (required)",
+          "password": "String (required, hashed, select: false)",
+          "businessName": "String",
+          "address": {
+            "street": "String",
+            "city": "String",
+            "state": "String",
+            "pincode": "String"
+          },
+          "documents": {
+            "aadhar": "String",
+            "pan": "String",
+            "businessLicense": "String"
+          },
+          "isVerified": "Boolean (default: false)",
+          "verificationToken": "String",
+          "resetPasswordToken": "String",
+          "resetPasswordExpire": "Date",
+          "properties": ["ObjectId (ref: 'Property')"],
+          "bookings": ["ObjectId (ref: 'Booking')"],
+          "createdAt": "Date (auto)",
+          "updatedAt": "Date (auto)"
+        },
+        "routes_used": [
+          "POST /api/partners/register",
+          "POST /api/auth/partner/login",
+          "GET /api/partners/properties",
+          "GET /api/partners/contact-requests"
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "total_collections": 13,
+    "collections_in_use": 13,
+    "collections_not_used": 0,
+    "note": "All collections are actively used in the application. No collections are remaining to be implemented."
+  },
+  "collection_names_list": [
+    "users",
+    "properties",
+    "bookings",
+    "admin",
+    "locations",
+    "propertytypes",
+    "site_settings",
+    "contacts",
+    "contactrequests",
+    "reviews",
+    "requirements",
+    "packages",
+    "partners"
+  ]
+}

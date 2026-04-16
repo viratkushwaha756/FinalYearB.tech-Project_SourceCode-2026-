@@ -1,0 +1,110 @@
+/* Settings page only – scoped under .admin-settings-page (no overlap with other admin pages) */
+.admin-settings-page {
+  padding: 0;
+}
+
+.admin-settings-page-header {
+  margin-bottom: 24px;
+}
+
+.admin-settings-page-header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--brand-text);
+  margin: 0 0 4px 0;
+}
+
+.admin-settings-page-header p {
+  font-size: 0.9rem;
+  color: var(--brand-muted);
+  margin: 0;
+}
+
+.admin-settings-page-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.admin-settings-page-card {
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.admin-settings-page-card h2 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--brand-text);
+  margin: 0 0 6px 0;
+}
+
+.admin-settings-page-card p {
+  font-size: 0.85rem;
+  color: var(--brand-muted);
+  margin: 0 0 14px 0;
+}
+
+/* Short, professional buttons – only inside .admin-settings-page */
+.admin-settings-page .admin-settings-page-btn {
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: opacity 0.15s, filter 0.15s;
+}
+
+.admin-settings-page .admin-settings-page-btn:hover:not(:disabled) {
+  opacity: 0.92;
+  filter: brightness(1.05);
+}
+
+.admin-settings-page .admin-settings-page-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.admin-settings-page-btn-green {
+  background: #047857;
+  color: #fff;
+}
+
+.admin-settings-page-btn-red {
+  background: #b91c1c;
+  color: #fff;
+}
+
+.admin-settings-page-form .admin-settings-page-form-group {
+  margin-bottom: 12px;
+}
+
+.admin-settings-page-form .admin-settings-page-form-group label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--brand-text);
+  margin-bottom: 4px;
+}
+
+.admin-settings-page-form .admin-settings-page-form-group input {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 0.875rem;
+  border: 1px solid var(--brand-border);
+  border-radius: 6px;
+  background: var(--brand-surface);
+  color: var(--brand-text);
+}
+
+.admin-settings-page-form-actions {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--brand-border);
+}

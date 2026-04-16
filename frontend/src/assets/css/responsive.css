@@ -1,0 +1,165 @@
+/* Responsive CSS - Converted from original responsive.css */
+
+/* Mobile First Approach */
+@media screen and (max-width: 576px) {
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .topbar {
+    padding: 5px 0;
+  }
+
+  .contact-information {
+    font-size: 12px;
+  }
+
+  .user-login {
+    font-size: 12px;
+  }
+
+  .header {
+    padding: 10px 0;
+  }
+
+  .logo {
+    max-height: 40px;
+  }
+
+  .search-accomodation {
+    position: relative;
+    transform: none;
+    top: auto;
+    left: auto;
+    padding: 20px 15px;
+    max-width: 100%;
+    margin-top: 20px;
+  }
+
+  .slider {
+    height: auto;
+    min-height: 300px;
+  }
+
+  .slider .slick-slide img {
+    height: 300px;
+  }
+
+  .searchbox-inner {
+    padding: 25px 20px;
+  }
+
+  .searchbox-inner h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+  }
+
+  .searchbox-inner h1 {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .searchbox-inner .input-group {
+    flex-direction: column;
+  }
+
+  .searchbox-inner .input-group select {
+    flex: 1;
+    width: 100%;
+    border-radius: 5px 5px 0 0;
+  }
+
+  .searchbox-inner .input-group input {
+    border-radius: 0;
+  }
+
+  .search-btn {
+    width: 100%;
+    border-radius: 0 0 5px 5px;
+    padding: 12px 20px;
+  }
+
+  .property-box {
+    padding: 10px;
+    margin-bottom: 20px;
+  }
+
+  .property-content h3 {
+    font-size: 14px;
+  }
+
+  .pt-10 {
+    padding-top: 50px;
+  }
+
+  .pb-10 {
+    padding-bottom: 50px;
+  }
+
+  .page-title h1 {
+    font-size: 18px;
+  }
+
+  .footer {
+    padding: 30px 0 20px 0;
+  }
+
+  .m-title {
+    font-size: 16px;
+  }
+
+  .whatsapp {
+    bottom: 10px;
+    right: 10px;
+    padding: 10px;
+  }
+
+  .whatsapp img {
+    width: 35px;
+  }
+
+  .scroll-btn {
+    bottom: 70px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* Tablet */
+@media screen and (min-width: 577px) and (max-width: 768px) {
+  .search-accomodation {
+    padding: 25px;
+  }
+
+  .property-box {
+    padding: 12px;
+  }
+
+  .pt-10 {
+    padding-top: 70px;
+  }
+
+  .pb-10 {
+    padding-bottom: 70px;
+  }
+}
+
+/* Desktop */
+@media screen and (min-width: 769px) {
+  .container {
+    max-width: 1240px;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .header,
+  .footer,
+  .whatsapp,
+  .scroll-btn {
+    display: none;
+  }
+}
+

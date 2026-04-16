@@ -1,0 +1,309 @@
+.admin-short-stay {
+  padding: 0;
+}
+
+.admin-short-stay-filters {
+  margin-bottom: 20px;
+}
+
+.admin-short-stay-select {
+  padding: 10px 14px;
+  border: 1px solid var(--brand-border);
+  border-radius: 8px;
+  background: var(--brand-surface);
+  color: var(--brand-text);
+  font-size: 0.95rem;
+  cursor: pointer;
+  min-width: 180px;
+}
+
+.admin-short-stay-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--brand-border);
+  border-radius: var(--card-radius);
+  background: var(--brand-surface);
+  box-shadow: var(--card-shadow);
+}
+
+.admin-short-stay-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-short-stay-table th,
+.admin-short-stay-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--brand-border);
+}
+
+.admin-short-stay-table th {
+  background: var(--brand-primary);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.admin-short-stay-table tbody tr:hover {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.short-stay-cell-customer,
+.short-stay-cell-property {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.short-stay-cell-muted {
+  font-size: 0.85rem;
+  color: var(--brand-muted);
+}
+
+.short-stay-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.short-stay-badge-pending {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.short-stay-badge-confirmed {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.short-stay-badge-completed {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.short-stay-badge-cancelled {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.short-stay-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.short-stay-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.short-stay-btn-checkout {
+  background: #2e7d32;
+  color: #fff;
+}
+
+.short-stay-btn-checkout:hover {
+  background: #1b5e20;
+}
+
+.short-stay-btn-cancel {
+  background: #c62828;
+  color: #fff;
+}
+
+.short-stay-btn-cancel:hover {
+  background: #b71c1c;
+}
+
+.admin-short-stay-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+  padding: 12px;
+}
+
+.admin-short-stay-pagination button {
+  padding: 8px 16px;
+  border: 1px solid var(--brand-border);
+  border-radius: 6px;
+  background: var(--brand-surface);
+  color: var(--brand-text);
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.admin-short-stay-pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.admin-short-stay-pagination button:not(:disabled):hover {
+  background: var(--brand-primary);
+  color: #fff;
+  border-color: var(--brand-primary);
+}
+
+.admin-short-stay-pagination span {
+  font-size: 0.9rem;
+  color: var(--brand-muted);
+}
+
+/* Room availability chart in admin (green = available, red = occupied) */
+.admin-availability-chart-section {
+  margin-bottom: 32px;
+  padding: 20px;
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+}
+
+.admin-availability-chart-section h2 {
+  font-size: 1.2rem;
+  margin: 0 0 8px 0;
+  color: var(--brand-text);
+}
+
+.admin-chart-desc {
+  font-size: 0.9rem;
+  color: var(--brand-muted);
+  margin: 0 0 16px 0;
+}
+
+.admin-availability-chart-section .admin-loading,
+.admin-availability-chart-section .admin-empty {
+  padding: 16px;
+  text-align: center;
+  color: var(--brand-muted);
+  font-size: 0.9rem;
+}
+
+.admin-chart-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.admin-chart-date {
+  padding: 10px 14px;
+  border: 1px solid var(--brand-border);
+  border-radius: 8px;
+  background: var(--brand-surface);
+  color: var(--brand-text);
+  font-size: 0.95rem;
+}
+
+.admin-short-stay-chart-wrap {
+  margin-top: 16px;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid var(--brand-border);
+}
+
+.admin-short-stay-chart-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--brand-text);
+  margin: 0 0 8px 0;
+}
+
+.admin-short-stay-chart-pricing {
+  font-size: 12px;
+  color: #047857;
+  font-weight: 500;
+  margin: 0 0 8px 0;
+}
+
+.admin-chart-refresh-btn {
+  background: #64748b;
+  color: #fff;
+}
+
+.admin-short-stay-chart-legend {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 10px;
+  font-size: 11px;
+  color: var(--brand-muted);
+}
+
+.admin-short-stay-legend-item.available::before,
+.admin-short-stay-legend-item.occupied::before {
+  content: '';
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.admin-short-stay-legend-item.available::before {
+  background: #22c55e;
+}
+
+.admin-short-stay-legend-item.occupied::before {
+  background: #dc2626;
+}
+
+.admin-short-stay-chart-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.admin-short-stay-chart-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+}
+
+.admin-short-stay-chart-label {
+  min-width: 72px;
+  color: var(--brand-muted);
+}
+
+.admin-short-stay-chart-bar-track {
+  flex: 1;
+  display: flex;
+  height: 20px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #e2e8f0;
+}
+
+.admin-short-stay-chart-bar {
+  min-width: 0;
+  transition: width 0.2s ease;
+}
+
+.admin-short-stay-chart-bar.available {
+  background: #22c55e;
+}
+
+.admin-short-stay-chart-bar.occupied {
+  background: #dc2626;
+}
+
+.admin-short-stay-chart-counts {
+  min-width: 36px;
+  text-align: right;
+  font-weight: 600;
+  color: var(--brand-text);
+}

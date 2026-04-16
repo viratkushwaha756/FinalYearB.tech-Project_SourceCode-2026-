@@ -1,0 +1,259 @@
+/* FavoriteProperties.css – brand-aligned */
+
+.favorites-page {
+  line-height: 1.5;
+  padding-bottom: 60px;
+}
+
+.favorites-page .container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* Hero uses gradient from brand.css */
+.favorites-page .favorites-hero {
+  padding: 48px 0 40px;
+  margin-bottom: var(--section-spacing);
+}
+
+.favorites-page .favorites-hero h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.favorites-page .hero-subtitle {
+  font-size: 1rem;
+  max-width: 600px;
+}
+  
+/* Favorites Header */
+.favorites-page .favorites-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: var(--section-spacing);
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--brand-border);
+}
+
+.favorites-page .summary-info h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--brand-text);
+  margin-bottom: 12px;
+  letter-spacing: -0.01em;
+}
+
+.favorites-page .type-breakdown {
+  display: flex;
+  gap: 24px;
+  font-size: 0.95rem;
+  color: var(--brand-muted);
+}
+
+.favorites-page .breakdown-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.favorites-page .breakdown-item strong {
+  color: var(--brand-secondary);
+  font-weight: 600;
+}
+
+/* Filter Tabs */
+.favorites-page .filter-tabs {
+  display: flex;
+  gap: 2px;
+  background: var(--brand-bg);
+  padding: 4px;
+  border-radius: 60px;
+  border: 1px solid var(--brand-border);
+}
+
+.favorites-page .filter-tab {
+  padding: 10px 24px;
+  border: none;
+  background: transparent;
+  border-radius: 60px;
+  font-size: 0.95rem;
+  font-weight: 550;
+  color: var(--brand-muted);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.favorites-page .filter-tab.active {
+  background: var(--brand-surface);
+  color: var(--brand-secondary);
+  box-shadow: var(--card-shadow);
+}
+
+/* Properties Grid */
+.favorites-page .properties-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-bottom: 60px;
+}
+
+.favorites-page .properties-grid .property-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--brand-border);
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  transition: 0.2s;
+  background: var(--brand-surface);
+  box-shadow: var(--card-shadow);
+}
+
+.favorites-page .properties-grid .property-card:hover {
+  border-color: var(--brand-primary);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.08);
+}
+
+/* Loading / Empty States */
+.favorites-page .loading-state {
+  text-align: center;
+  padding: 80px 24px;
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: var(--card-radius);
+  margin: var(--section-spacing) 0;
+}
+
+.favorites-page .loading-spinner {
+  width: 48px;
+  height: 48px;
+  border: 3px solid var(--brand-border);
+  border-top-color: var(--brand-secondary);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 24px;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.favorites-page .loading-state p {
+  font-size: 1.1rem;
+  color: var(--brand-muted);
+  margin: 0;
+}
+
+.favorites-page .empty-state {
+  text-align: center;
+  padding: 80px 24px;
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: var(--card-radius);
+  max-width: 600px;
+  margin: var(--section-spacing) auto;
+}
+
+.favorites-page .empty-icon {
+  font-size: 3.2rem;
+  color: var(--brand-muted);
+  margin-bottom: 24px;
+}
+
+.favorites-page .empty-state h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--brand-text);
+  margin-bottom: 16px;
+}
+
+.favorites-page .empty-state p {
+  font-size: 1.1rem;
+  color: var(--brand-muted);
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+.favorites-page .empty-filter-state {
+  text-align: center;
+  padding: 60px 24px;
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: var(--card-radius);
+  margin: var(--section-spacing) 0;
+}
+
+.favorites-page .empty-filter-state .empty-icon {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.favorites-page .empty-filter-state h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--brand-text);
+  margin-bottom: 12px;
+}
+
+.favorites-page .empty-filter-state p {
+  font-size: 1rem;
+  color: var(--brand-muted);
+  margin-bottom: 24px;
+}
+
+/* Buttons */
+.favorites-page .btn {
+  padding: 12px 32px;
+  border-radius: 40px;
+  font-weight: 550;
+  font-size: 0.98rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: 0.15s;
+  background: var(--brand-surface);
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
+}
+
+.favorites-page .btn-primary {
+  background: var(--brand-secondary);
+  color: white;
+}
+
+.favorites-page .btn-primary:hover { filter: brightness(0.9); }
+
+.favorites-page .btn-outline {
+  border: 1px solid var(--brand-border);
+  color: var(--brand-secondary);
+  background: var(--brand-surface);
+}
+
+.favorites-page .btn-outline:hover {
+  background: var(--brand-bg);
+  border-color: var(--brand-secondary);
+}
+
+@media (max-width: 1100px) {
+  .favorites-page .properties-grid { grid-template-columns: repeat(2, 1fr); }
+  .favorites-page .favorites-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+  .favorites-page .type-breakdown { flex-wrap: wrap; gap: 16px; }
+}
+
+@media (max-width: 768px) {
+  .favorites-page .container { padding: 0 20px; }
+  .favorites-page .favorites-hero h1 { font-size: 2rem; }
+  .favorites-page .properties-grid { grid-template-columns: 1fr; }
+  .favorites-page .filter-tabs { flex-wrap: wrap; width: 100%; }
+  .favorites-page .filter-tab { flex: 1; text-align: center; padding: 10px 16px; }
+  .favorites-page .type-breakdown { flex-direction: column; gap: 8px; }
+  .favorites-page .empty-state,
+  .favorites-page .empty-filter-state,
+  .favorites-page .loading-state { padding: 48px 20px; }
+  .favorites-page .empty-state h2 { font-size: 1.5rem; }
+}

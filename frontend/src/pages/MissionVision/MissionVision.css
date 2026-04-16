@@ -1,0 +1,27 @@
+.mission-vision-page {
+  min-height: 80vh;
+}
+
+.mission-box,
+.vision-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  height: 100%;
+}
+
+.mission-box h2,
+.vision-box h2 {
+  color: #029036;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.mission-box p,
+.vision-box p {
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+

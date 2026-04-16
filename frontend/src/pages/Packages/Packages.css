@@ -1,0 +1,57 @@
+.packages-page {
+  min-height: 80vh;
+}
+
+.package-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+  height: 100%;
+}
+
+.package-box h3 {
+  color: #029036;
+  margin-bottom: 20px;
+}
+
+.package-price {
+  font-size: 32px;
+  font-weight: bold;
+  color: #029036;
+  margin-bottom: 30px;
+}
+
+.package-features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.package-features li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.package-features li i {
+  margin-right: 10px;
+  width: 20px;
+}
+
+.package-features li .fa-check {
+  color: #28a745;
+}
+
+.package-features li .fa-times {
+  color: #dc3545;
+}
+
+.btn-block {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+}
+

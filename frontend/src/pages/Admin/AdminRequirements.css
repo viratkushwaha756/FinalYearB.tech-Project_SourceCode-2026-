@@ -1,0 +1,61 @@
+.admin-requirements {
+  padding: 0;
+}
+
+.admin-requirements-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 20px;
+}
+
+.admin-requirement-card {
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: var(--card-radius);
+  padding: 20px;
+  box-shadow: var(--card-shadow);
+}
+
+.requirement-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--brand-border);
+}
+
+.requirement-card-header h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--brand-text);
+  margin: 0 0 4px;
+}
+
+.requirement-card-header p {
+  font-size: 0.9rem;
+  color: var(--brand-muted);
+  margin: 0;
+}
+
+.requirement-card-body p {
+  margin: 0 0 8px;
+  color: var(--brand-text);
+}
+
+.requirement-message {
+  background: var(--brand-bg);
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 12px;
+  font-style: italic;
+}
+
+.requirement-date {
+  font-size: 0.85rem;
+  color: var(--brand-muted);
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}

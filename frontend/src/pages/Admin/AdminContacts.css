@@ -1,0 +1,79 @@
+.admin-contacts {
+  padding: 0;
+}
+
+.admin-contacts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-contact-card {
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: var(--card-radius);
+  padding: 20px;
+  box-shadow: var(--card-shadow);
+}
+
+.contact-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--brand-border);
+}
+
+.contact-card-header h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--brand-text);
+  margin: 0 0 4px;
+}
+
+.contact-card-header p {
+  font-size: 0.9rem;
+  color: var(--brand-muted);
+  margin: 0;
+}
+
+.status-select {
+  padding: 6px 12px;
+  border: 1px solid var(--brand-border);
+  border-radius: 6px;
+  background: var(--brand-surface);
+  color: var(--brand-text);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.contact-card-body {
+  margin-bottom: 16px;
+}
+
+.contact-subject {
+  font-weight: 600;
+  color: var(--brand-text);
+  margin: 0 0 12px;
+}
+
+.contact-message {
+  color: var(--brand-text);
+  line-height: 1.6;
+  margin: 0 0 12px;
+}
+
+.contact-date {
+  font-size: 0.85rem;
+  color: var(--brand-muted);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.contact-card-actions {
+  display: flex;
+  justify-content: flex-end;
+}

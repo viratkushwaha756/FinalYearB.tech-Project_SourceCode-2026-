@@ -1,0 +1,356 @@
+/* Short Stay Management page wrapper */
+.admin-short-stay-mgmt {
+  padding: 0;
+}
+
+.admin-short-stay-mgmt-header {
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.admin-short-stay-mgmt-header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--brand-text);
+  margin: 0 0 4px 0;
+}
+
+.admin-short-stay-mgmt-header p {
+  font-size: 0.9rem;
+  color: var(--brand-muted);
+  margin: 0;
+}
+
+.admin-short-stay-mgmt-bookings-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #fff;
+  background: var(--brand-primary, #1e3a5f);
+  border-radius: 8px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+}
+
+.admin-short-stay-mgmt-bookings-link:hover {
+  opacity: 0.92;
+  color: #fff;
+}
+
+/* AdminCatalog – scoped to .admin-catalog only (no overlap with other pages) */
+.admin-catalog {
+  padding: 0;
+}
+
+.admin-catalog-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--brand-border);
+}
+
+.admin-catalog-tab {
+  padding: 8px 16px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--brand-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: -1px;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.admin-catalog-tab:hover {
+  color: var(--brand-text);
+}
+
+.admin-catalog-tab.active {
+  color: #047857;
+  border-bottom-color: #047857;
+}
+
+.admin-catalog-content {
+  padding: 0;
+}
+
+.admin-catalog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.admin-catalog-header h2,
+.admin-catalog-content > h2 {
+  font-size: 1.1rem;
+  margin: 0 0 8px 0;
+  color: var(--brand-text);
+}
+
+.admin-catalog-desc {
+  font-size: 0.85rem;
+  color: var(--brand-muted);
+  margin: 0 0 16px 0;
+}
+
+/* Short, professional buttons – only inside .admin-catalog */
+.admin-catalog .admin-catalog-btn {
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: opacity 0.15s, filter 0.15s;
+}
+
+.admin-catalog .admin-catalog-btn:hover {
+  opacity: 0.92;
+  filter: brightness(1.05);
+}
+
+.admin-catalog .admin-catalog-btn-sm {
+  padding: 5px 12px;
+  font-size: 0.75rem;
+}
+
+.admin-catalog-btn-green {
+  background: #047857;
+  color: #fff;
+}
+
+.admin-catalog-btn-red {
+  background: #b91c1c;
+  color: #fff;
+}
+
+.admin-catalog-btn-gray {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.admin-catalog-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-catalog-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 16px;
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: 8px;
+}
+
+.admin-catalog-item-body {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-catalog-item-body > i {
+  color: var(--brand-muted);
+  width: 20px;
+  text-align: center;
+}
+
+.admin-catalog-item-body .admin-catalog-item-img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--brand-border);
+}
+
+.admin-catalog-item-body h3 {
+  font-size: 0.95rem;
+  margin: 0 0 2px 0;
+  color: var(--brand-text);
+}
+
+.admin-catalog-item-value {
+  font-size: 0.8rem;
+  color: var(--brand-muted);
+  margin: 0;
+}
+
+.admin-catalog-badge {
+  font-size: 0.7rem;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.admin-catalog-badge.active {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.admin-catalog-badge.inactive {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.admin-catalog-item-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.admin-catalog-loading,
+.admin-catalog-empty {
+  padding: 24px;
+  text-align: center;
+  color: var(--brand-muted);
+  font-size: 0.9rem;
+}
+
+.admin-catalog-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.admin-catalog-modal-inner {
+  background: var(--brand-surface);
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 440px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+.admin-catalog-modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.admin-catalog-modal-head h3 {
+  font-size: 1rem;
+  margin: 0;
+  color: var(--brand-text);
+}
+
+.admin-catalog-modal-close {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  color: var(--brand-muted);
+  cursor: pointer;
+  padding: 4px;
+}
+
+.admin-catalog-form .admin-catalog-form-group {
+  margin-bottom: 12px;
+}
+
+.admin-catalog-form .admin-catalog-form-group label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--brand-text);
+  margin-bottom: 4px;
+}
+
+.admin-catalog-field-hint {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--brand-muted);
+  margin-top: 4px;
+  line-height: 1.35;
+}
+
+.admin-catalog-form .admin-catalog-form-group input,
+.admin-catalog-form .admin-catalog-form-group textarea {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 0.875rem;
+  border: 1px solid var(--brand-border);
+  border-radius: 6px;
+  background: var(--brand-surface);
+  color: var(--brand-text);
+}
+
+.admin-catalog-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.admin-catalog-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 16px;
+  cursor: pointer;
+}
+
+.admin-catalog-file-input {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+
+.admin-catalog-upload-status {
+  font-size: 0.8rem;
+  color: var(--brand-muted);
+  margin-left: 8px;
+}
+
+.admin-catalog-image-preview {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-catalog-image-preview img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--brand-border);
+}
+
+.admin-catalog-form-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--brand-border);
+}
+
+.admin-catalog-pricing-form {
+  max-width: 320px;
+}
